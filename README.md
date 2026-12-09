@@ -14,8 +14,9 @@ TaqMan primer/probe design, in-silico inclusivity/exclusivity and multiplex comp
 ## Key results
 
 **388 QC-passed genomes** (240 target, 100 near-neighbour *Vibrio*, 48 background) → 44 candidate assays on 24 de-novo
-species markers + 3 toxin genes → a **2-tube × 3-dye panel** with every target genome detected and **zero predicted
-cross-reactions** in 148 non-target genomes (default stringency, 540-setting sensitivity sweep).
+species markers + 3 toxin genes → a **2-tube × 3-dye panel**. It detects 100 % of genomes for 5 of 6 targets (*trh* 94.7 %),
+with **zero predicted cross-reactions** (each species assay screened against 308 non-target genomes; robust across
+a 540-setting stringency sweep).
 
 | Tube | Dye | Target | Marker | Forward (5′→3′) | Reverse (5′→3′) | Probe (5′→3′) | Amplicon (bp) | Inclusivity | Exclusivity | STs |
 |---|---|---|---|---|---|---|---|---|---|---|
