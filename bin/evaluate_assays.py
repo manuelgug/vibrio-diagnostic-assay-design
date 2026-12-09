@@ -73,7 +73,8 @@ def draw_tree(tree_file, genomes, panel, pos, out):
     y(t.root)
     xmax = max(depths.values())
     fig = plt.figure(figsize=(10, max(6, 0.028 * len(tips) + 2)))
-    ax = fig.add_axes([0.02, 0.04, 0.50, 0.84]); hx = fig.add_axes([0.53, 0.04, 0.22, 0.84], sharey=ax)
+    H = 0.80   # plot height (figure fraction); leaves room for the rotated channel headers
+    ax = fig.add_axes([0.02, 0.04, 0.50, H]); hx = fig.add_axes([0.53, 0.04, 0.22, H], sharey=ax)
     for c in t.find_clades(order="preorder"):
         for k in c.clades:
             ax.plot([depths[c], depths[c]], [ypos[c], ypos[k]], c="#555555", lw=0.5)
@@ -91,7 +92,10 @@ def draw_tree(tree_file, genomes, panel, pos, out):
             if (a.assay_id, c.name) in pos:
                 hx.add_patch(Rectangle((j + 0.06, ypos[c] - 0.5), 0.88, 1, color=col, lw=0))
     hx.set_xlim(0, len(cols)); hx.set_xticks(np.arange(len(cols)) + 0.5)
-    hx.set_xticklabels([label_fmt(c) for c in cols], rotation=55, ha="left", fontsize=8)
+    hx.set_xticklabels([f"{label_fmt(c)}  {tb}\u00b7{ch}" for c, tb, ch in zip(cols, panel.tube, panel.channel)],
+                       rotation=55, ha="left", fontsize=8)
+    for tl, c in zip(hx.get_xticklabels(), cols):
+        tl.set_style("italic" if c.startswith("V_") else "normal")
     hx.xaxis.tick_top(); hx.tick_params(left=False, labelleft=False, length=0)
     for s in hx.spines.values():
         s.set_visible(False)
@@ -100,13 +104,18 @@ def draw_tree(tree_file, genomes, panel, pos, out):
     # clade labels
     tl = pd.DataFrame({"tip": [c.name for c in tips], "y": [ypos[c] for c in tips]})
     tl["label"] = tl.tip.map(lab)
-    for l, sub in tl.groupby("label"):
+    lbl = tl.groupby("label").y.agg(["median", "size"]).sort_values("median")
+    to_fig = lambda v: fig.transFigure.inverted().transform(ax.transData.transform((0, v)))[1]
+    yy = np.array([to_fig(v) for v in lbl["median"]])
+    for k in range(1, len(yy)):            # push labels apart (top to bottom) so they never overlap
+        yy[k] = min(yy[k], yy[k - 1] - 0.013)
+    for (l, r_), yf in zip(lbl.iterrows(), yy):
         is_t = l in TARGET_COLORS
-        fig.text(0.765, 0.04 + 0.84 * (1 - (sub.y.median() + 0.5) / len(tips)), f"{label_fmt(l)} (n={len(sub)})",
+        fig.text(0.765, yf, f"{label_fmt(l)} (n={int(r_['size'])})",
                  fontsize=8.5 if is_t else 6.5, style="italic", va="center",
                  color=TARGET_COLORS.get(l, TEXT2), fontweight="bold" if is_t else "normal")
     fig.suptitle("Core-genome phylogeny (IQ-TREE, GTR+G) with predicted panel results per genome",
-                 x=0.02, ha="left", fontweight="bold", y=0.985)
+                 x=0.02, ha="left", fontweight="bold", y=0.995)
     fig.savefig(out, dpi=220)
 
 
@@ -131,6 +140,7 @@ def main():
     A = pd.read_csv(a.assays, sep="\t").merge(cand[["marker_id", "target", "marker_type", "cluster", "gene", "product"]],
                                               on="marker_id")
     A = A.merge(pd.read_csv(a.conservation, sep="\t"), on="marker_id", how="left")
+    A = A.sort_values("assay_id", ignore_index=True)   # canonical order: collectFile order is arbitrary
     P = pd.read_csv(a.products, sep="\t")
     P = P[P.genome.isin(G.accession)]
     mlst = pd.read_csv(a.mlst, sep="\t", dtype=str).set_index("accession").ST
@@ -196,7 +206,9 @@ def main():
     A["worst_dimer_dg"] = A[dg_cols].min(axis=1)
     A["score"] = (100 * (A.inclusivity + A.exclusivity - 1) + 5 * A.perfect_match_inclusivity
                   - 0.5 * np.clip(-6 - A.worst_dimer_dg, 0, None) - 0.2 * A.primer3_penalty).round(2)
-    A = A.sort_values(["target", "score"], ascending=[True, False])
+    # deterministic ranking: score ties (input order from collectFile is arbitrary) are broken by
+    # the weaker worst-case dimer (cleaner multiplex), then by assay id
+    A = A.sort_values(["target", "score", "worst_dimer_dg", "assay_id"], ascending=[True, False, False, True])
     A["rank_in_target"] = A.groupby("target").cumcount() + 1
     A.to_csv("assay_performance.tsv", sep="\t", index=False)
 
@@ -240,26 +252,39 @@ def main():
     # ---- all-candidate overview: one dot per assay, panel choice ringed ----------------
     order = [t for t in layout.target if t in set(A.target)]
     rng = np.random.default_rng(a.seed)
-    fig, axes = plt.subplots(1, 2, figsize=(10, 0.55 * len(order) + 1.6), sharey=True)
-    for k, (col, xl) in enumerate([("inclusivity", "target genomes detected (%)"),
-                                   ("exclusivity", "non-target genomes predicted positive (%)")]):
-        ax = axes[k]
+    fig, axes = plt.subplots(1, 2, figsize=(10, 0.6 * len(order) + 1.7), sharey=True,
+                             gridspec_kw=dict(width_ratios=[3, 1.2], wspace=0.06))
+    fp_max = max(5, int(A.FP.max()) + 1)
+    for k, ax in enumerate(axes):
         for i, t in enumerate(order):
             s_ = A[A.target == t]
-            x = s_[col] * 100 if k == 0 else (1 - s_[col]) * 100
-            y = i + rng.uniform(-0.18, 0.18, len(s_))
-            ax.scatter(x, y, s=34, c=color_for(t), edgecolor="white", lw=0.7, zorder=3, alpha=0.9)
-            sel = s_.rank_in_target == 1
-            ax.scatter(x[sel], y[sel], s=110, facecolor="none", edgecolor="#191919", lw=1.4, zorder=4)
-        ax.set_xlabel(xl); ax.grid(axis="x", color="#eeeeee", lw=0.8); ax.set_axisbelow(True)
-        if k == 1:
-            ax.set_xlim(-0.5, max(5, ((1 - A.exclusivity) * 100).max() * 1.15))
+            x = s_.inclusivity * 100 if k == 0 else s_.FP
+            y = i + rng.uniform(-0.2, 0.2, len(s_))
+            ax.scatter(x, y, s=40, c=color_for(t), edgecolor="white", lw=0.8, zorder=3)
+            sel = (s_.rank_in_target == 1).values
+            ax.scatter(x[sel], y[sel], s=150, facecolor="none", edgecolor="#191919", lw=1.5, zorder=4)
+        ax.grid(axis="x", color="#eeeeee", lw=0.8); ax.set_axisbelow(True)
+        ax.tick_params(axis="y", length=0)
+    axes[0].set_xlim(0, 104); axes[0].set_xlabel("target genomes detected (%)")
+    axes[1].set_xlim(-0.6, fp_max); axes[1].set_xticks(range(0, fp_max + 1))
+    axes[1].set_xlabel("non-target genomes positive (n)")
+    axes[1].spines["left"].set_visible(False)
     axes[0].set_yticks(range(len(order)))
-    axes[0].set_yticklabels([label_fmt(t) + (" (toxin)" if not t.startswith("V_") else "") for t in order])
+    ylab = []
+    for t in order:
+        r_ = A[A.target == t].iloc[0]
+        ylab.append(f"{label_fmt(t)}  (n={r_.n_target} vs {r_.n_nontarget})" if t.startswith("V_")
+                    else f"{t} carriers  (n={r_.n_target} vs {r_.n_nontarget})")
+    axes[0].set_yticklabels(ylab)
+    for tl, t in zip(axes[0].get_yticklabels(), order):
+        tl.set_style("italic" if t.startswith("V_") else "normal"); tl.set_color("#191919")
     axes[0].invert_yaxis()
-    fig.suptitle(f"All {len(A)} candidate assays at default stringency (ring = selected for panel)",
-                 x=0.01, ha="left", fontweight="bold")
-    fig.tight_layout(); fig.savefig("candidate_assays.png", dpi=200)
+    axes[0].scatter([], [], s=150, facecolor="none", edgecolor="#191919", lw=1.5, label="selected for panel")
+    axes[0].legend(loc="lower left", fontsize=8)
+    fig.suptitle(f"All {len(A)} candidate assays at default stringency: detection of targets vs. cross-reaction",
+                 x=0.01, ha="left", fontweight="bold", y=0.97)
+    fig.subplots_adjust(top=0.9)
+    fig.savefig("candidate_assays.png", dpi=200)
 
     # ---- binding-site mismatch profile in targets -----------------------------------
     best = P.assign(tot=P.F_mm + P.R_mm + np.where(P.P_mm == 99, 9, P.P_mm)).sort_values("tot") \
@@ -277,18 +302,28 @@ def main():
             vc = pd.Series(vals).value_counts(normalize=True).reindex(cats).fillna(0) * 100
             mrows.append(dict(target=p.target, oligo=o, **vc.to_dict()))
     M = pd.DataFrame(mrows); M.to_csv("binding_site_mismatches.tsv", sep="\t", index=False)
-    fig, ax = plt.subplots(figsize=(8, 0.3 * len(M) + 1.6))
+    oname = {"F": "forward", "R": "reverse", "P": "probe"}
+    ypos_ = np.arange(len(M)) + np.repeat(np.arange(len(M) // 3), 3) * 0.6   # gap between targets
+    fig, ax = plt.subplots(figsize=(8, 0.27 * len(M) + 1.9))
     left = np.zeros(len(M))
-    ylab = [f"{label_fmt(t)}  {o}" for t, o in zip(M.target, M.oligo)]
     for c, col in zip(cats, ccol):
-        ax.barh(range(len(M)), M[c], left=left, color=col, edgecolor="white", lw=1, label=c, height=0.8)
+        ax.barh(ypos_, M[c], left=left, color=col, edgecolor="white", lw=1, label=c, height=0.82)
         left += M[c].values
-    ax.set_yticks(range(len(M))); ax.set_yticklabels(ylab, fontsize=7.5); ax.invert_yaxis()
+    for y_, v in zip(ypos_, M["0"]):
+        ax.text(101, y_, f"{v:.0f} %", va="center", fontsize=7.5, color="#191919")
+    ax.set_yticks(ypos_); ax.set_yticklabels([oname[o] for o in M.oligo], fontsize=7.5)
+    ax.tick_params(axis="y", length=0)
+    for k in range(0, len(M), 3):
+        t = M.target.iloc[k]
+        ax.text(-11, ypos_[k + 1], label_fmt(t), ha="right", va="center", fontsize=8.5, fontweight="bold",
+                style="italic" if t.startswith("V_") else "normal", color="#191919")
+    ax.invert_yaxis(); ax.spines["left"].set_visible(False)
     ax.set_xlabel("% of target genomes"); ax.set_xlim(0, 100)
-    ax.legend(title="mismatches at binding site", ncol=6, fontsize=7.5, title_fontsize=8, loc="upper left",
-              bbox_to_anchor=(0, -0.12 - 0.6 / len(M)))
-    ax.set_title("Primer/probe binding-site variation across all target genomes (F, R, probe)", loc="left")
-    fig.tight_layout(); fig.savefig("binding_site_mismatches.png", dpi=200)
+    ax.text(101, ypos_[0] - 1.1, "perfect\nmatch", fontsize=7, color=TEXT2, va="bottom")
+    ax.legend(title="mismatches at binding site", ncol=6, fontsize=7.5, title_fontsize=8, loc="lower left",
+              bbox_to_anchor=(0, 1.0), alignment="left")
+    ax.set_title("Primer/probe binding-site variation across all target genomes", loc="left", pad=44)
+    fig.savefig("binding_site_mismatches.png", dpi=200)
 
     # ---- multiplex compatibility ---------------------------------------------------
     olig = []
@@ -307,19 +342,29 @@ def main():
                               end_stability_dg=round(primer3.calc_end_stability(s1, s2, **THERMO).dg / 1000, 2),
                               flag=dg < -9))
     pd.DataFrame(drows).sort_values("dimer_dg").to_csv("multiplex_dimers.tsv", sep="\t", index=False)
-    fig, ax = plt.subplots(figsize=(8.2, 7))
-    sns.heatmap(D, cmap="Oranges_r", vmin=-14, vmax=0, square=True, linewidths=0.4, linecolor="white",
-                cbar_kws={"label": "heterodimer dG (kcal/mol, 60 C)", "shrink": 0.7}, ax=ax)
-    tubes = [o[2] for o in olig]
-    start = 0
-    for t, n in pd.Series(tubes).groupby(tubes, sort=False).size().items():
-        ax.add_patch(Rectangle((start, start), n, n, fill=False, ec="#191919", lw=1.6))
-        ax.text(start + n - 0.2, start + n - 0.25, f"tube {t}", ha="right", va="bottom", fontsize=9,
-                fontweight="bold", bbox=dict(fc="white", ec="none", pad=1.5))
-        start += n
-    ax.set_title("Multiplex compatibility: oligo cross-dimers (boxes = oligos sharing a tube)", loc="left")
-    ax.tick_params(labelsize=7)
-    fig.tight_layout(); fig.savefig("multiplex_dimers.png", dpi=200)
+    tubes = list(dict.fromkeys(o[2] for o in olig))
+    sizes = [sum(o[2] == t for o in olig) for t in tubes]
+    fig, axes = plt.subplots(1, len(tubes), figsize=(5.2 * len(tubes), 5.6),
+                             gridspec_kw=dict(width_ratios=sizes))
+    for ax, t in zip(np.atleast_1d(axes), tubes):
+        names = [o[0] for o in olig if o[2] == t]
+        sub_ = D.loc[names, names]
+        mask = np.triu(np.ones_like(sub_, dtype=bool), k=1)
+        ann = sub_.map(lambda v: f"{v:.1f}" if v <= -6 else "")
+        sns.heatmap(sub_, mask=mask, cmap="Oranges_r", vmin=-14, vmax=0, square=True, linewidths=0.6,
+                    linecolor="white", annot=ann, fmt="", annot_kws={"size": 6.5}, cbar=False, ax=ax)
+        for r_, c_ in zip(*np.where((sub_.values < -9) & ~mask)):
+            ax.add_patch(Rectangle((c_, r_), 1, 1, fill=False, ec="#191919", lw=1.6))
+        ax.tick_params(labelsize=7, length=0)
+        ax.set_title(f"tube {t}", loc="left", fontsize=10)
+    cb = fig.colorbar(np.atleast_1d(axes)[-1].collections[0], ax=axes, shrink=0.6, pad=0.02)
+    cb.set_label("heterodimer \u0394G (kcal/mol, 60 \u00b0C)")
+    cb.ax.axhline(-9, color="#191919", lw=1.2); cb.ax.text(1.6, -9, "flag", va="center", fontsize=7,
+                                                         transform=cb.ax.get_yaxis_transform())
+    n_flag = sum(r["flag"] for r in drows)
+    fig.suptitle(f"Multiplex compatibility: every oligo pair sharing a tube ({n_flag} pair{'s' if n_flag != 1 else ''} below "
+                 f"\u22129 kcal/mol, boxed; values shown \u2264 \u22126)", x=0.01, ha="left", fontweight="bold")
+    fig.savefig("multiplex_dimers.png", dpi=200)
 
     # ---- phylogeny + panel ---------------------------------------------------------
     draw_tree(a.tree, G, panel, pos, "phylogeny_panel.png")
@@ -349,16 +394,22 @@ def main():
         index=mock.community, columns=panel.target) * 100
     ev = S.pivot(index="community", columns="target", values="expected").reindex(
         index=mock.community, columns=panel.target) * 100
-    ann = pv.round(0).astype(int).astype(str) + "%\n(exp " + ev.round(0).astype(int).astype(str) + "%)"
-    fig, ax = plt.subplots(figsize=(9, 4.2))
+    ann = pv.round(0).astype(int).astype(str) + " %\nexp. " + ev.round(0).astype(int).astype(str) + " %"
+    fig, ax = plt.subplots(figsize=(10.5, 4.6))
     sns.heatmap(pv, cmap="Blues", vmin=0, vmax=100, annot=ann, fmt="", annot_kws={"size": 7.5},
-                linewidths=1.5, linecolor="white", cbar_kws={"label": "replicates with positive channel (%)"}, ax=ax)
-    ax.set_xticklabels([f"{label_fmt(t)}\n{c}" for t, c in zip(panel.target, panel.tube + "-" + panel.channel)],
-                       rotation=0, fontsize=7.5)
-    ax.set_yticklabels([c.replace("_", " ", 1).replace("_", " ") for c in pv.index], rotation=0, fontsize=8)
+                linewidths=2, linecolor="white", cbar_kws={"label": "replicates with positive channel (%)",
+                                                           "shrink": 0.8}, ax=ax)
+    ax.set_xticklabels([f"{label_fmt(t)}\ntube {tb} \u00b7 {c}" for t, tb, c in
+                        zip(panel.target, panel.tube, panel.channel)], rotation=0, fontsize=7.5)
+    for tl, t in zip(ax.get_xticklabels(), panel.target):
+        tl.set_style("italic" if t.startswith("V_") else "normal")
+    desc = mock.set_index("community").description.reindex(pv.index)
+    ax.set_yticklabels([f"{c.split('_')[0]}  {d}" if len(d) <= 60 else f"{c.split('_')[0]}  {d[:58]}\u2026"
+                        for c, d in desc.items()], rotation=0, fontsize=8)
+    ax.tick_params(length=0)
     ax.set_xlabel(""); ax.set_ylabel("")
-    ax.set_title(f"Mock communities ({a.n_mock_reps} random strain draws each): predicted vs expected channel calls",
-                 loc="left")
+    ax.set_title(f"Mock communities ({a.n_mock_reps} random draws each): predicted vs. expected channel calls "
+                 f"\n(agreement {S.agreement.mean() * 100:.1f} %)", loc="left")
     fig.tight_layout(); fig.savefig("mock_communities.png", dpi=200)
 
 

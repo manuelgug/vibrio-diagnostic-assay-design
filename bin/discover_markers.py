@@ -120,30 +120,46 @@ def main():
     scores.to_csv("cluster_specificity.tsv.gz", sep="\t", index=False)
     ml = pd.DataFrame(ml_rows); ml.to_csv("ml_feature_importance.tsv", sep="\t", index=False)
 
-    # ---- Figure: specificity landscape ------------------------------------------
-    fig, axes = plt.subplots(1, len(targets), figsize=(4.2 * len(targets), 3.9), sharey=True)
+    # ---- Figure: specificity landscape (full range + zoom on the ideal corner) -----
+    fig, axes = plt.subplots(1, len(targets), figsize=(4.4 * len(targets), 4.2), sharey=True)
     for ax, t in zip(np.atleast_1d(axes), targets):
         s = scores[scores.target == t]
-        ax.scatter(s.prev_nontarget, s.prev_target, s=4, c="#cfcfcf", lw=0, rasterized=True, label="all clusters")
-        mlt = ml[(ml.target == t) & (ml["rank"] <= 20)]
-        sm = s[s.cluster.isin(mlt.cluster)]
-        ax.scatter(sm.prev_nontarget, sm.prev_target, s=26, facecolor="none", edgecolor="#191919", lw=0.9,
-                   label="RF top-20 features")
-        c = cand[(cand.target == t)]
-        sc = s[s.cluster.isin(c.cluster)]
-        ax.scatter(sc.prev_nontarget, sc.prev_target, s=30, c=TARGET_COLORS[t], edgecolor="white", lw=0.8,
-                   zorder=3, label="selected candidate markers")
+        sm = s[s.cluster.isin(ml[(ml.target == t) & (ml["rank"] <= 20)].cluster)]
+        sc = s[s.cluster.isin(cand[cand.target == t].cluster)]
+        ins = ax.inset_axes([0.42, 0.22, 0.54, 0.54])
+        for a_, big in ((ax, False), (ins, True)):
+            a_.scatter(s.prev_nontarget, s.prev_target, s=7 if big else 4, c="#cfcfcf", lw=0, rasterized=True,
+                       label="all gene clusters")
+            a_.scatter(sm.prev_nontarget, sm.prev_target, s=46 if big else 26, facecolor="none",
+                       edgecolor="#191919", lw=0.9, label="random-forest top-20")
+            a_.scatter(sc.prev_nontarget, sc.prev_target, s=34 if big else 22, c=TARGET_COLORS[t],
+                       edgecolor="white", lw=0.8, zorder=3, label=f"selected markers (n={len(sc)})")
+        ins.set_xlim(-0.004, 0.08); ins.set_ylim(0.9, 1.006)
+        lo = sc.prev_target.min() * 100
+        rng_ = "100" if lo > 99.95 else f"{lo:.0f}\u2013100"
+        ins.annotate(f"{len(sc)} selected markers, all here:\n{rng_} % of "
+                     f"targets, 0 non-targets", xy=(0, sc.prev_target.min()), xytext=(0.014, 0.925), fontsize=7,
+                     color="#191919", bbox=dict(fc="white", ec="none", pad=1),
+                     arrowprops=dict(arrowstyle="-", color="#666666", lw=0.7))
+        ins.axvspan(-0.004, 0, color=TARGET_COLORS[t], alpha=0.08, lw=0)
+        ins.tick_params(labelsize=6.5); ins.set_title("zoom", fontsize=7, loc="left", color="#666666",
+                                                     fontweight="normal")
+        for sp in ins.spines.values():
+            sp.set_visible(True); sp.set_color("#bbbbbb")
+        ax.indicate_inset_zoom(ins, edgecolor="#999999")
         acc = ml[ml.target == t].cv_balanced_accuracy.iloc[0]
         ax.set_title(label_fmt(t), style="italic", loc="left")
         ax.text(0.98, 0.03, f"RF 5-fold balanced acc. {acc:.3f}", transform=ax.transAxes, ha="right",
                 fontsize=7.5, color="#666666")
         ax.set_xlabel("prevalence in non-target genomes")
-        ax.set_xlim(-0.03, 1.03); ax.set_ylim(-0.03, 1.03)
+        ax.set_xlim(-0.03, 1.03); ax.set_ylim(-0.03, 1.06)
     np.atleast_1d(axes)[0].set_ylabel("prevalence in target genomes")
-    np.atleast_1d(axes)[0].legend(loc="center right", fontsize=7.5, markerscale=1.2)
-    fig.suptitle("Pan-genome specificity landscape: ideal markers sit top-left", x=0.01, ha="left",
-                 fontweight="bold")
-    fig.tight_layout(); fig.savefig("specificity_landscape.png", dpi=200)
+    fig.suptitle("Pan-genome specificity landscape: one dot per gene cluster; ideal markers sit top-left",
+                 x=0.01, ha="left", fontweight="bold")
+    h_, l_ = np.atleast_1d(axes)[0].get_legend_handles_labels()
+    fig.tight_layout(rect=(0, 0.06, 1, 1))
+    fig.legend(h_, [x.split(" (n=")[0] for x in l_], loc="lower center", ncol=3, fontsize=8, markerscale=1.3)
+    fig.savefig("specificity_landscape.png", dpi=200)
 
     # ---- Figure: marker prevalence heatmap across all taxa ----------------------
     order = g.drop_duplicates("label").label.tolist()
