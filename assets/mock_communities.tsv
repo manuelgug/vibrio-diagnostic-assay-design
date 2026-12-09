@@ -1,0 +1,6 @@
+community	description	composition
+M1_targets_only	The three target species in equal proportion	V_parahaemolyticus:0.34,V_vulnificus:0.33,V_cholerae:0.33
+M2_near_neighbours	Targets diluted in closely related Vibrio spp.	V_parahaemolyticus:0.05,V_vulnificus:0.05,V_cholerae:0.05,V_alginolyticus:0.25,V_mimicus:0.2,V_metoecus:0.1,V_natriegens:0.1,V_harveyi:0.1,V_fluvialis:0.1
+M3_seafood_background	Targets in a seafood / environmental background flora	V_parahaemolyticus:0.1,V_vulnificus:0.1,V_cholerae:0.1,Photobacterium_damselae:0.2,Shewanella_baltica:0.2,Aeromonas_hydrophila:0.15,Pseudomonas_fluorescens:0.15
+M4_low_abundance_Vp	V. parahaemolyticus at 0.1 % in near-neighbour flora	V_parahaemolyticus:0.001,V_alginolyticus:0.5,V_harveyi:0.3,V_campbellii:0.199
+M5_no_targets	Exclusivity: no target species present	V_alginolyticus:0.3,V_mimicus:0.2,V_metoecus:0.1,Grimontia_hollisae:0.1,Escherichia_coli:0.1,Listeria_monocytogenes:0.1,Salmonella_enterica:0.1

@@ -1,0 +1,24 @@
+label	taxon	role	n_max	include
+V_parahaemolyticus	Vibrio parahaemolyticus	target	80	GCF_000196095.1
+V_vulnificus	Vibrio vulnificus	target	80	GCF_000039765.1,GCF_000009745.1
+V_cholerae	Vibrio cholerae	target	80	GCF_000006745.1,GCF_000016245.1
+V_mimicus	Vibrio mimicus	near_neighbour	10	
+V_metoecus	Vibrio metoecus	near_neighbour	10	
+V_alginolyticus	Vibrio alginolyticus	near_neighbour	10	
+V_natriegens	Vibrio natriegens	near_neighbour	10	
+V_harveyi	Vibrio harveyi	near_neighbour	10	
+V_campbellii	Vibrio campbellii	near_neighbour	10	
+V_fluvialis	Vibrio fluvialis	near_neighbour	10	
+V_navarrensis	Vibrio navarrensis	near_neighbour	10	
+V_anguillarum	Vibrio anguillarum	near_neighbour	10	
+V_diabolicus	Vibrio diabolicus	near_neighbour	10	
+Grimontia_hollisae	Grimontia hollisae	background	5	
+Photobacterium_damselae	Photobacterium damselae	background	5	
+Aeromonas_hydrophila	Aeromonas hydrophila	background	5	
+Shewanella_baltica	Shewanella baltica	background	5	
+Plesiomonas_shigelloides	Plesiomonas shigelloides	background	5	
+Escherichia_coli	Escherichia coli	background	5	
+Salmonella_enterica	Salmonella enterica	background	5	
+Listeria_monocytogenes	Listeria monocytogenes	background	5	
+Pseudomonas_fluorescens	Pseudomonas fluorescens	background	5	
+Staphylococcus_aureus	Staphylococcus aureus	background	5	

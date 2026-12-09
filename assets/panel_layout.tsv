@@ -1,0 +1,7 @@
+target	tube	channel
+V_parahaemolyticus	A	FAM
+tdh	A	HEX
+trh	A	ROX
+V_vulnificus	B	FAM
+V_cholerae	B	HEX
+ctxA	B	ROX

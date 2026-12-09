@@ -1,0 +1,20 @@
+accession	label	role	organism	strain	level	n_contigs	contig_n50	genome_size	gc	checkm_completeness	checkm_contamination	ani_status	ani_best	country	isolation_source	collection_date
+GCF_000196095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus RIMD 2210633	RIMD 2210633 substr. RIMD 2210633	Complete Genome	2	3288558	5165770	45.5	99.49	0.6	species_match	98.54			
+GCF_000706965.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN007460	Contig	58	418110	5089463	45.5	99.91	0.6	species_match	98.45	USA	stool	2013-08-07
+GCF_000707245.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN001617	Contig	40	386259	5200027	45.0	99.55	1.35	species_match	98.44	USA	not provided	1997
+GCF_000707265.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN012493	Contig	47	329201	5123258	45.0	99.61	1.48	species_match	98.51	USA	oyster	2010
+GCF_000039765.1	V_vulnificus	target	Vibrio vulnificus CMCP6	CMCP6	Complete Genome	2	3281866	5126696	46.5	99.34	0.42	species_match	98.21			
+GCF_000009745.1	V_vulnificus	target	Vibrio vulnificus YJ016	YJ016	Complete Genome	3	3354505	5260086	46.5	99.31	0.51	species_match	98.14			
+GCF_000959765.1	V_vulnificus	target	Vibrio vulnificus	SC9740	Contig	118	319216	4971258	46.5	96.41	2.63	species_match	98.45	South Korea	seawater	2011-03-27
+GCF_001653775.1	V_vulnificus	target	Vibrio vulnificus	FORC_016	Complete Genome	2	3234424	5072369	46.5	97.83	1.7	species_match	98.04	South Korea	blood sample	2009-07-31
+GCF_000006745.1	V_cholerae	target	Vibrio cholerae O1 biovar El Tor str. N16961	N16961	Complete Genome	2	2961149	4033464	47.5	97.79	0.24	species_match	99.37			
+GCF_000016245.1	V_cholerae	target	Vibrio cholerae O395	O395	Complete Genome	2	3024069	4132319	47.5	99.29	0.24	species_match	99.98			
+GCF_000220765.2	V_cholerae	target	Vibrio cholerae HE39	HE39	Contig	16	644573	3937798	47.5	98.69	0.4	species_match	98.15			
+GCF_000234945.1	V_cholerae	target	Vibrio cholerae HC-21A1	HC-21A1	Scaffold	133	126837	4030433	47.5	99.34	0.24	species_match	99.36			
+GCF_000175975.1	V_mimicus	near_neighbour	Vibrio mimicus VM603	VM603	Contig	195	69000	4350709	46.5	97.18	2.65	species_match	97.25			
+GCF_000176215.1	V_metoecus	near_neighbour	Vibrio metoecus	RC341	Contig	28	300667	4008705	47.0	98.11	0.11	species_match	97.48	USA		1998
+GCF_018831165.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	BW13	Contig	70	357135	5378559	44.5	99.52	2.8	species_match	98.63	Malaysia	ballast water	2017-04-24
+GCF_014525215.1	V_harveyi	near_neighbour	Vibrio harveyi	2014V-1006	Contig	3	3631721	5890073	45.0	97.4	3.82	species_match	98.75	USA	missing	missing
+GCF_001558255.2	Grimontia_hollisae	background	Grimontia hollisae	FDAARGOS_111	Complete Genome	2	3215321	3998439	49.5	99.41	0.27	species_match	99.99	USA	human	missing
+GCF_006124835.1	Photobacterium_damselae	background	Photobacterium damselae	Hep-2a-14	Contig	103	121515	4366567	41.0	97.24	1.79	species_match	98.26	USA	hepatopancreas	2014-09
+GCF_024508055.1	Escherichia_coli	background	Escherichia coli	Evo1	Complete Genome	5	4675043	4816893	51.0	98.61	0.23	species_match	99.25	missing	missing	missing

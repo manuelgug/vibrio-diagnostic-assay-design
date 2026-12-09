@@ -1,0 +1,4 @@
+marker	host	product_regex	description
+ctxA	V_cholerae	^cholera enterotoxin catalytic subunit	cholera toxin A subunit (toxigenic V. cholerae, CTXphi prophage)
+tdh	V_parahaemolyticus	^thermostable direct hemolysin TDH	thermostable direct haemolysin (Kanagawa phenomenon)
+trh	V_parahaemolyticus	(?:TDH-related|TRH)	TDH-related haemolysin (trh1/trh2)

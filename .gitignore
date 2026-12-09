@@ -1,0 +1,9 @@
+work/
+.nextflow*
+.conda-env/
+results_test/
+__pycache__/
+*.pyc
+results/pipeline_info/
+results/**/*.aln.fna
+results/
