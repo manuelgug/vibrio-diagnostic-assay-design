@@ -8,6 +8,21 @@ vibrios (*V. parahaemolyticus*, *V. vulnificus*, *V. cholerae*) and their toxin 
 One reproducible Nextflow workflow does genome retrieval, species QC, pan-genome marker discovery, TaqMan
 primer/probe design, in-silico inclusivity/exclusivity and multiplex checks, and outputs the panel below.
 
+## The problem
+
+*V. parahaemolyticus* is a leading cause of seafood-associated bacterial gastroenteritis, mostly from raw or
+undercooked shellfish. *V. vulnificus* is rarer but causes septicaemia and wound infections with a high case-fatality
+rate, and toxigenic *V. cholerae* causes cholera. All three live in estuarine and coastal water, so they are regularly
+found in oysters, shrimp and fish, next to harmless *Vibrio* species (*V. alginolyticus*, *V. harveyi*, *V. mimicus*…)
+that share most of their genes and grow in the same enrichment broth. Culture and biochemical confirmation takes days.
+
+Finding the species is not the same as finding a hazard. Most *V. parahaemolyticus* in seafood lack the haemolysin
+genes *tdh* and *trh* that mark pathogenic strains, and most non-O1/non-O139 *V. cholerae* lack *ctxA*, which sits on
+the CTXφ prophage. These genes move between strains, and even between species, on mobile elements. The assay therefore
+has to (1) detect each species across its full lineage diversity, (2) stay silent on near-neighbour vibrios and
+background flora, and (3) report each toxin gene as its own result, so that one enrichment answers both "which
+species" and "is it toxigenic", on a standard real-time PCR instrument in as few wells as possible.
+
 ## The protocol this project arrived at
 
 ![assay protocol](docs/img/assay_protocol.png)
@@ -103,6 +118,39 @@ Tables: [`assay_performance.tsv`](results/evaluate_assays/assay_performance.tsv)
 [`toxin_carriers.tsv`](results/toxin_carriers/toxin_carriers.tsv),
 [`mock_community_summary.tsv`](results/evaluate_assays/mock_community_summary.tsv).
 
+## R&D conclusion
+
+Of the 44 candidate assays evaluated in silico (36 on species markers, 3 on *ctxA*, 1 on *tdh*, 3 single-allele
+*trh* sets and their combination), none amplified a non-target genome, and 35 detected 100 % of their targets: 31 of
+the 36 species assays, all 3 *ctxA* assays and the single *tdh* assay. 31 of those 35 also match every target genome
+with no mismatch at all. *trh* is the exception: no single design covered more than 13 of 19 carriers (68 %), so
+three allele-specific sets share one dye and together reach 18/19 (94.7 %, 8 of 9 STs). The one missed carrier
+(GCF_001727655.1, *V. parahaemolyticus* ST65) yields a product only with the allele-3 set, and with a 3′-terminal
+mismatch in both primers.
+
+The 2-well × 3-dye panel above, the top-ranked assay per target, is selected for experimental evaluation. In silico
+it detects 80/80 genomes of each species across all 100 STs typed (38 + 33 + 29), 40/40 *tdh* and 35/35 *ctxA*
+carriers, with no false positive in any channel, and 5,990 of 6,000 mock-community channel calls (99.8 %) are
+correct, the 10 misses all being the uncovered *trh* allele. Of the 141 oligo pairs sharing a well, one is flagged
+(trh F3 × trh R2, ΔG −12.3 kcal/mol); no well-B pair is weaker than −6.07 kcal/mol. Each species also has a backup
+design on an independent marker gene with the same in-silico result (80/80, 0 false positives, perfect match in
+every target): `V_parahaemolyticus__C018605__A2`, `V_vulnificus__C029881__A1` and `V_cholerae__C011578__A1`. The
+main open risk is the *trh* channel, whose allele-3 set carries both the flagged dimer and the partial ST65
+binding; it is the first to redesign if the bench confirms either.
+
+## Experimental validation plan
+
+| Stage | What | Acceptance criterion (proposed) |
+|---|---|---|
+| 1 · Oligo QC | Order the 6 panel channels (FAM/HEX/ROX, 3 oligo sets in the *trh* channel) and the 3 species backups. Primer-BLAST each pair against core_nt; check synthesis QC (MS, purity) | No unexpected perfect off-target product; oligos pass supplier QC |
+| 2 · Efficiency & LoD | Singleplex 10-fold gDNA dilution series, 10⁶–10⁰ GE/reaction, on RIMD 2210633 (*V. parahaemolyticus*, *tdh*+), CMCP6 or YJ016 (*V. vulnificus*), N16961 or O395 (*V. cholerae*, *ctxA*+) and one *trh*+ strain per allele set; 3 runs × 3 replicates | Efficiency 90–110 %, R² ≥ 0.98, LoD₉₅ ≤ 10 GE/reaction per channel; sets the Ct cut-off |
+| 3 · Inclusivity | ≥ 50 strains per species spanning the STs typed here (38 Vp / 33 Vv / 29 Vc) and other sources/regions; ≥ 20 *tdh*+ and ≥ 20 *trh*+ *V. parahaemolyticus* covering *trh1* and *trh2*, **including an ST65 *trh*+ isolate** (the single in-silico miss, allele-3 set); *ctxA*+ O1 and O139 *V. cholerae* | 100 % detection at 10× LoD for the species, *tdh* and *ctxA* channels; ≥ 95 % for *trh*; every miss sequenced and explained |
+| 4 · Exclusivity | ≥ 30 non-target strains at 10⁶ GE: the 10 near-neighbours screened in silico (*V. mimicus*, *V. metoecus*, *V. alginolyticus*, *V. natriegens*, *V. harveyi*, *V. campbellii*, *V. fluvialis*, *V. navarrensis*, *V. anguillarum*, *V. diabolicus*), of which *V. mimicus* (*tdh*+/*ctxA*+) and *Grimontia hollisae* (*tdh*+) test that a toxin signal is reported without a species call, plus seafood/enteric flora (*Photobacterium damselae*, *Aeromonas hydrophila*, *Shewanella baltica*, *Plesiomonas shigelloides*, *E. coli*, *Salmonella enterica*) | No species-channel signal before cycle 40; toxin channels positive only where the gene is present, and reported with the species result |
+| 5 · Multiplex interference | Each assay singleplex vs. in its well (A: Vp/*tdh*/*trh*; B: Vv/*Vc*/*ctxA*), alone and with the other 5 templates at 10⁵ GE; no-template controls in replicate, watching the flagged trh F3 × trh R2 pair (ΔG −12.3 kcal/mol) | ΔCt (multiplex − singleplex) ≤ 0.5 at 10× LoD and no loss of LoD; no NTC amplification. If the *trh* channel fails, swap in a redesigned allele-3 set or move it to a third well |
+| 6 · Matrix | Oyster, shrimp and finfish homogenates spiked at 1–10 CFU/25 g, plus naturally contaminated samples, after APW enrichment; in parallel with the culture reference method (ISO 21872-1 / FDA BAM ch. 9) and an extraction blank per batch | ≥ 95 % agreement with culture; no inhibition (internal control in a 4th dye, or 1:10 dilution giving ΔCt ≈ 3.3); discordant samples resolved by isolate sequencing |
+| 7 · Reproducibility | 3 independent runs × 2 operators × 2 instrument models, ± 1 °C annealing, ± 20 % primer/probe concentration, two reagent lots | Ct shift ≤ 1 cycle, no change in call; inter-run CV of Ct ≤ 5 % |
+| 8 · Feedback loop | Any strain giving a discordant call (inclusivity miss, unexpected exclusivity signal, matrix discordance) is whole-genome sequenced, added to [`assets/assemblies.tsv`](assets/assemblies.tsv), and the pipeline is re-run | Marker selection, consensus and panel ranking updated; the new genome is covered by the next design version |
+
 ## Quick start
 
 ```bash
@@ -138,6 +186,13 @@ mismatch rules, amplicon size, panel layout…) lives in [`nextflow.config`](nex
 | Evaluation | Inclusivity/exclusivity at default stringency; 540-point stringency sweep; composite ranking → best assay per target → 2-well × 3-dye panel; cross-dimer ΔG for all oligos sharing a well; mock communities. | pandas, primer3-py |
 | Phylogeny | 80 random single-copy core genes → concatenated ML tree, annotated with predicted panel calls. | MAFFT, IQ-TREE 2 |
 
+## Software versions
+
+Pinned in [`environment.yml`](environment.yml) (also used by the [`Dockerfile`](Dockerfile)): Nextflow ≥ 25.04,
+Python 3.11, NCBI datasets CLI 18, seqkit 2.8, skani 0.2.2, mlst 2.23, MMseqs2 15-6f452, MAFFT 7.526,
+IQ-TREE 2.3.6, BLAST+ 2.16, primer3-py 2.0.3, Biopython 1.84, pandas 2.2, numpy 1.26, scipy 1.14,
+scikit-learn 1.5, matplotlib 3.9, seaborn 0.13, jinja2 3.1.
+
 ## Repository layout
 
 ```
@@ -158,6 +213,40 @@ docs/                        metro map + protocol figure (and the scripts that d
 * The panel has no internal amplification control; with 3 dyes used per well, add one in a 4th channel (e.g. Cy5).
 * Public genomes over-represent clinical and outbreak lineages; environmental diversity is under-sampled.
 * The pan-genome relies on NCBI PGAP annotations. For in-house assemblies, annotate with PGAP/Bakta first.
+
+## References
+
+**Biology and diagnostics**
+
+* Nishibuchi M., Kaper J.B. (1995) Thermostable direct hemolysin gene of *Vibrio parahaemolyticus*: a virulence gene
+  acquired by a marine bacterium. *Infect Immun* 63:2093–2099.
+* Waldor M.K., Mekalanos J.J. (1996) Lysogenic conversion by a filamentous phage encoding cholera toxin. *Science*
+  272:1910–1914.
+* Makino K. et al. (2003) Genome sequence of *Vibrio parahaemolyticus*: a pathogenic mechanism distinct from that of
+  *V. cholerae*. *Lancet* 361:743–749.
+* Jones M.K., Oliver J.D. (2009) *Vibrio vulnificus*: disease and pathogenesis. *Infect Immun* 77:1723–1733.
+* Nordstrom J.L. et al. (2007) Development of a multiplex real-time PCR assay with an internal amplification control
+  for the detection of total and pathogenic *Vibrio parahaemolyticus* bacteria in oysters. *Appl Environ Microbiol*
+  73:5840–5847.
+* ISO 21872-1:2017. Microbiology of the food chain — Horizontal method for the determination of *Vibrio* spp.
+
+**Software**
+
+* Di Tommaso P. et al. (2017) Nextflow enables reproducible computational workflows. *Nat Biotechnol* 35:316–319.
+* Shaw J., Yu Y.W. (2023) Fast and robust metagenomic sequence comparison through sparse chaining with skani. *Nat
+  Methods* 20:1661–1665.
+* Steinegger M., Söding J. (2017) MMseqs2 enables sensitive protein sequence searching for the analysis of massive
+  data sets. *Nat Biotechnol* 35:1026–1028.
+* Katoh K., Standley D.M. (2013) MAFFT multiple sequence alignment software version 7: improvements in performance
+  and usability. *Mol Biol Evol* 30:772–780.
+* Untergasser A. et al. (2012) Primer3 — new capabilities and interfaces. *Nucleic Acids Res* 40:e115.
+* Minh B.Q. et al. (2020) IQ-TREE 2: new models and efficient methods for phylogenetic inference in the genomic era.
+  *Mol Biol Evol* 37:1530–1534.
+* Camacho C. et al. (2009) BLAST+: architecture and applications. *BMC Bioinformatics* 10:421.
+* Jolley K.A., Bray J.E., Maiden M.C.J. (2018) Open-access bacterial population genomics: BIGSdb software, the
+  PubMLST.org website and their applications. *Wellcome Open Res* 3:124. (MLST schemes; typing with
+  [`mlst`](https://github.com/tseemann/mlst), T. Seemann.)
+* NCBI Datasets, <https://www.ncbi.nlm.nih.gov/datasets/> (genome retrieval and assembly metadata).
 
 ## License
 
