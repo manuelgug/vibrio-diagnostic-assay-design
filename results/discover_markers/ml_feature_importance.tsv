@@ -1,0 +1,151 @@
+target	rank	cluster	importance	cv_balanced_accuracy	rule_based_marker	gene	product
+V_parahaemolyticus	1	C020013	0.019999999999999674	1.0	True	pcp	pyroglutamyl-peptidase I
+V_parahaemolyticus	2	C019027	0.009999999999999844	1.0	True		outer membrane beta-barrel protein
+V_parahaemolyticus	3	C090807	0.009999999999999832	1.0	True	rodZ	cytoskeleton protein RodZ
+V_parahaemolyticus	4	C018545	0.009999999999999825	1.0	True		HvfC/BufC N-terminal domain-containing protein
+V_parahaemolyticus	5	C019516	0.009999999999999822	1.0	True		general secretion pathway protein GspB
+V_parahaemolyticus	6	C019297	0.009999999999999811	1.0	True		phosphate/phosphite/phosphonate ABC transporter substrate-binding protein
+V_parahaemolyticus	7	C019302	0.009999999999999799	1.0	True		tetratricopeptide repeat-containing diguanylate cyclase
+V_parahaemolyticus	8	C019485	0.008981847548260351	1.0	False		sugar transporter
+V_parahaemolyticus	9	C031206	0.007095215687561865	1.0	False		hypothetical protein
+V_parahaemolyticus	10	C019879	0.007060781648487696	1.0	True	flgA	flagellar basal body P-ring formation chaperone FlgA
+V_parahaemolyticus	11	C020476	0.007022980728789684	1.0	True		YdcF family protein
+V_parahaemolyticus	12	C033680	0.006928643265949693	1.0	True		hypothetical protein
+V_parahaemolyticus	13	C020213	0.0068153968425380095	1.0	False		GreA/GreB family elongation factor
+V_parahaemolyticus	14	C018662	0.006708246628603715	1.0	False	bioC	malonyl-ACP O-methyltransferase BioC
+V_parahaemolyticus	15	C019995	0.006666666666666567	1.0	False		hypothetical protein
+V_parahaemolyticus	16	C020024	0.0066666666666665665	1.0	True		redox-active disulfide-containing membrane protein
+V_parahaemolyticus	17	C019910	0.006666666666666564	1.0	True		hypothetical protein
+V_parahaemolyticus	18	C033676	0.00666666666666656	1.0	True	panE	2-dehydropantoate 2-reductase
+V_parahaemolyticus	19	C020481	0.00666666666666656	1.0	True		class I SAM-dependent methyltransferase
+V_parahaemolyticus	20	C018979	0.00666666666666656	1.0	True		serine protease external chaperone
+V_parahaemolyticus	21	C018845	0.0066666666666665595	1.0	True		response regulator transcription factor
+V_parahaemolyticus	22	C092208	0.006666666666666559	1.0	True		BatD family protein
+V_parahaemolyticus	23	C055139	0.006666666666666557	1.0	True		proprotein convertase P-domain-containing protein
+V_parahaemolyticus	24	C018669	0.006666666666666554	1.0	True		hypothetical protein
+V_parahaemolyticus	25	C020504	0.0066666666666665535	1.0	True		GNAT family N-acetyltransferase
+V_parahaemolyticus	26	C097850	0.006666666666666553	1.0	True		copper resistance protein NlpE
+V_parahaemolyticus	27	C090919	0.006666666666666551	1.0	True		hypothetical protein
+V_parahaemolyticus	28	C019193	0.00666666666666655	1.0	True		flagellar brake protein
+V_parahaemolyticus	29	C018477	0.006666666666666548	1.0	True		DsbE family thiol:disulfide interchange protein
+V_parahaemolyticus	30	C019133	0.006666666666666548	1.0	False		phage holin family protein
+V_parahaemolyticus	31	C020161	0.006666666666666548	1.0	True		glycosyltransferase
+V_parahaemolyticus	32	C018608	0.006666666666666548	1.0	True		GGDEF domain-containing protein
+V_parahaemolyticus	33	C019569	0.006666666666666544	1.0	True		ChaN family lipoprotein
+V_parahaemolyticus	34	C026548	0.006666666666666544	1.0	True		SURF1 family protein
+V_parahaemolyticus	35	C053877	0.00666666666666654	1.0	True		winged helix-turn-helix domain-containing protein
+V_parahaemolyticus	36	C026497	0.006666666666666535	1.0	True		hypothetical protein
+V_parahaemolyticus	37	C018446	0.006635528701679474	1.0	False	ati1	Ati1 family type III secretion system chaperone
+V_parahaemolyticus	38	C019782	0.0065808078659907	1.0	False		DUF1499 domain-containing protein
+V_parahaemolyticus	39	C018992	0.0065265096172820395	1.0	True	tagF	type VI secretion system-associated protein TagF
+V_parahaemolyticus	40	C018985	0.006505542294823553	1.0	True		hypothetical protein
+V_parahaemolyticus	41	C034423	0.006372613812360258	1.0	False		TPR domain-containing protein
+V_parahaemolyticus	42	C026541	0.0062824506101131945	1.0	False		GNAT family N-acetyltransferase
+V_parahaemolyticus	43	C095507	0.006238482589340575	1.0	False		alpha-ketoglutarate-dependent dioxygenase AlkB family protein
+V_parahaemolyticus	44	C018650	0.006236839662463532	1.0	False		GNAT family N-acetyltransferase
+V_parahaemolyticus	45	C019777	0.006142527381508405	1.0	False		hypothetical protein
+V_parahaemolyticus	46	C020321	0.006041829095134914	1.0	False		aminoglycoside phosphotransferase family protein
+V_parahaemolyticus	47	C106033	0.0058814554995259526	1.0	False		DUF3306 domain-containing protein
+V_parahaemolyticus	48	C019617	0.005861806274248337	1.0	False		helix-turn-helix domain-containing protein
+V_parahaemolyticus	49	C020098	0.004137001599934567	1.0	True		HAD family hydrolase
+V_parahaemolyticus	50	C018175	0.004058448209692092	1.0	True		NfeD family protein
+V_vulnificus	1	C031174	0.009999999999999867	1.0	True		regulatory protein ToxS
+V_vulnificus	2	C025556	0.009999999999999851	1.0	True		patatin-like phospholipase family protein
+V_vulnificus	3	C025513	0.009999999999999842	1.0	True		UPF0149 family protein
+V_vulnificus	4	C026271	0.009999999999999842	1.0	True		histidine phosphatase family protein
+V_vulnificus	5	C026667	0.00666666666666659	1.0	True		sensor histidine kinase
+V_vulnificus	6	C054981	0.0066666666666665795	1.0	True		DUF805 domain-containing protein
+V_vulnificus	7	C025240	0.006666666666666579	1.0	True		phosphatase domain-containing putative toxin
+V_vulnificus	8	C025340	0.006666666666666578	1.0	True	truD	tRNA pseudouridine(13) synthase TruD
+V_vulnificus	9	C025832	0.006666666666666575	1.0	True		YbaY family lipoprotein
+V_vulnificus	10	C042001	0.006666666666666573	1.0	False		hypothetical protein
+V_vulnificus	11	C052207	0.006666666666666573	1.0	True		SPOR domain-containing protein
+V_vulnificus	12	C082620	0.006666666666666573	1.0	True		acyltransferase
+V_vulnificus	13	C026482	0.006666666666666573	1.0	True		methyl-accepting chemotaxis protein
+V_vulnificus	14	C025155	0.006666666666666571	1.0	True	thiP	thiamine/thiamine pyrophosphate ABC transporter permease ThiP
+V_vulnificus	15	C026139	0.006666666666666569	1.0	True		LutB/LldF family L-lactate oxidation iron-sulfur protein
+V_vulnificus	16	C025080	0.006666666666666567	1.0	False		zinc ribbon domain-containing protein
+V_vulnificus	17	C026063	0.0066666666666665665	1.0	True		calcium/sodium antiporter
+V_vulnificus	18	C026032	0.006666666666666566	1.0	True		TetR/AcrR family transcriptional regulator
+V_vulnificus	19	C026034	0.006666666666666566	1.0	True		HopJ type III effector protein
+V_vulnificus	20	C025646	0.006666666666666566	1.0	True		sigma-54-dependent transcriptional regulator
+V_vulnificus	21	C025892	0.006666666666666565	1.0	False		hypothetical protein
+V_vulnificus	22	C069894	0.006666666666666565	1.0	True	panE	2-dehydropantoate 2-reductase
+V_vulnificus	23	C026027	0.006666666666666561	1.0	True	tssL	type VI secretion system protein TssL, long form
+V_vulnificus	24	C026875	0.00666666666666656	1.0	True		AraC family transcriptional regulator
+V_vulnificus	25	C042143	0.00666666666666656	1.0	True		ATP-binding protein
+V_vulnificus	26	C054332	0.006666666666666559	1.0	True		chemotaxis protein
+V_vulnificus	27	C026022	0.006666666666666552	1.0	True	tssF	type VI secretion system baseplate subunit TssF
+V_vulnificus	28	C026407	0.006586435312440875	1.0	True		PepSY-associated TM helix domain-containing protein
+V_vulnificus	29	C025056	0.0065851034660095505	1.0	True		TonB-dependent receptor
+V_vulnificus	30	C025459	0.0033333333333333067	1.0	True		DUF2802 domain-containing protein
+V_vulnificus	31	C025121	0.003333333333333306	1.0	True	zapE	cell division protein ZapE
+V_vulnificus	32	C025139	0.0033333333333333028	1.0	True		MJ1255/VC2487 family glycosyltransferase
+V_vulnificus	33	C025120	0.003333333333333301	1.0	True	sspB	ClpXP protease specificity-enhancing factor
+V_vulnificus	34	C056998	0.0033333333333333006	1.0	True	mshL	pilus (MSHA type) biogenesis protein MshL
+V_vulnificus	35	C082370	0.0033333333333333006	1.0	True		4'-phosphopantetheinyl transferase family protein
+V_vulnificus	36	C025150	0.0033333333333332997	1.0	True	lptC	LPS export ABC transporter periplasmic protein LptC
+V_vulnificus	37	C039062	0.0033333333333332997	1.0	True		MBL fold metallo-hydrolase
+V_vulnificus	38	C026076	0.0033333333333332984	1.0	True		bifunctional diguanylate cyclase/phosphodiesterase
+V_vulnificus	39	C025303	0.003333333333333298	1.0	True		hypothetical protein
+V_vulnificus	40	C025424	0.003333333333333298	1.0	False		hypothetical protein
+V_vulnificus	41	C025867	0.003333333333333298	1.0	True	rbsD	D-ribose pyranase
+V_vulnificus	42	C025985	0.003333333333333298	1.0	True		YeeE/YedE family protein
+V_vulnificus	43	C025930	0.0033333333333332976	1.0	True		hypothetical protein
+V_vulnificus	44	C041962	0.003333333333333297	1.0	True		prepilin-type N-terminal cleavage/methylation domain-containing protein
+V_vulnificus	45	C025650	0.003333333333333297	1.0	True		TorD/DmsD family molecular chaperone
+V_vulnificus	46	C025133	0.0033333333333332963	1.0	True		SIMPL domain-containing protein
+V_vulnificus	47	C025489	0.003333333333333296	1.0	True	lpxK	tetraacyldisaccharide 4'-kinase
+V_vulnificus	48	C025568	0.003333333333333296	1.0	True		glycosyltransferase family 4 protein
+V_vulnificus	49	C042762	0.0033333333333332954	1.0	True	zipA	cell division protein ZipA
+V_vulnificus	50	C025022	0.0033333333333332954	1.0	True	flgA	flagellar basal body P-ring formation chaperone FlgA
+V_cholerae	1	C008982	0.017046313325530707	1.0	False		hypothetical protein
+V_cholerae	2	C004117	0.016498109092972033	1.0	False	yccX	acylphosphatase
+V_cholerae	3	C009100	0.010385101707607432	1.0	True		C40 family peptidase
+V_cholerae	4	C008413	0.010089528410028971	1.0	True		L-tyrosine/L-tryptophan isonitrile synthase family protein
+V_cholerae	5	C006491	0.010085862007075012	1.0	True		efflux RND transporter periplasmic adaptor subunit
+V_cholerae	6	C008342	0.010065555497727268	1.0	True	vibD	vibriobactin biosynthesis 4'-phosphopantetheinyl transferase VibD
+V_cholerae	7	C008012	0.009999999999999893	1.0	True		L,D-transpeptidase family protein
+V_cholerae	8	C037643	0.009917304433380509	1.0	True		NifB/NifX family molybdenum-iron cluster-binding protein
+V_cholerae	9	C070212	0.009676688885729463	1.0	False		BatD family protein
+V_cholerae	10	C014573	0.009352847223405413	1.0	False		DUF2799 domain-containing protein
+V_cholerae	11	C008093	0.00873690806940596	1.0	False	prtV	M6 family metalloprotease PrtV
+V_cholerae	12	C011765	0.007694916583732542	1.0	True		phenolic acid decarboxylase
+V_cholerae	13	C008152	0.007031970714566862	1.0	True		tRNA1(Val) (adenine(37)-N6)-methyltransferase
+V_cholerae	14	C002663	0.006969111301521136	1.0	True	cobU	bifunctional adenosylcobinamide kinase/adenosylcobinamide-phosphate guanylyltransferase
+V_cholerae	15	C000548	0.006922363951675622	1.0	True		general secretion pathway protein GspB
+V_cholerae	16	C014555	0.006907088393524017	1.0	False		hypothetical protein
+V_cholerae	17	C004710	0.006821968598724822	1.0	False	acuI	acrylyl-CoA reductase (NADPH)
+V_cholerae	18	C003305	0.006795893942080135	1.0	True	pabC	aminodeoxychorismate lyase
+V_cholerae	19	C006063	0.006749101570040207	1.0	True		hypothetical protein
+V_cholerae	20	C014563	0.006666666666666619	1.0	True		putative pterin-binding protein
+V_cholerae	21	C008989	0.00666666666666661	1.0	True		substrate-binding periplasmic protein
+V_cholerae	22	C079643	0.006666666666666609	1.0	False		DUF3389 family protein
+V_cholerae	23	C065451	0.006666666666666604	1.0	True	rodZ	cytoskeleton protein RodZ
+V_cholerae	24	C012144	0.006666666666666599	1.0	True		AAA family ATPase
+V_cholerae	25	C004613	0.006666666666666599	1.0	False		hypothetical protein
+V_cholerae	26	C014690	0.006666666666666596	1.0	True		hypothetical protein
+V_cholerae	27	C059014	0.006666666666666595	1.0	True		RNA-binding S4 domain-containing protein
+V_cholerae	28	C006713	0.006666666666666582	1.0	True		lipase secretion chaperone
+V_cholerae	29	C005030	0.0065167262755983935	1.0	False		diguanylate cyclase
+V_cholerae	30	C011289	0.0064396004236773295	1.0	False		YqcC family protein
+V_cholerae	31	C008332	0.006430942429427615	1.0	True		Lcl C-terminal domain-containing protein
+V_cholerae	32	C011191	0.006430942429427584	1.0	True		methyltransferase
+V_cholerae	33	C012457	0.006377860813993694	1.0	False		RluA family pseudouridine synthase
+V_cholerae	34	C097203	0.006370016937866208	1.0	False		lipase family alpha/beta hydrolase
+V_cholerae	35	C009414	0.00628269088678893	1.0	False		tRNA-uridine aminocarboxypropyltransferase
+V_cholerae	36	C003576	0.006253286064650171	1.0	False		SDR family oxidoreductase
+V_cholerae	37	C008511	0.006252790944405766	1.0	False	dacB	serine-type D-Ala-D-Ala carboxypeptidase
+V_cholerae	38	C007891	0.006245037792898188	1.0	False		NAD(P)H-binding protein
+V_cholerae	39	C000272	0.00624311522763226	1.0	False		hypothetical protein
+V_cholerae	40	C005977	0.006196227572636359	1.0	False		glutaredoxin family protein
+V_cholerae	41	C065552	0.006088578262655459	1.0	False		helix-turn-helix transcriptional regulator
+V_cholerae	42	C069295	0.005990910708117686	1.0	False		ABC transporter substrate-binding protein
+V_cholerae	43	C008878	0.005938475187033624	1.0	False		NAD-dependent succinate-semialdehyde dehydrogenase
+V_cholerae	44	C010282	0.005902675648235898	1.0	False		hypothetical protein
+V_cholerae	45	C001110	0.005884055531481631	1.0	False		arginyltransferase
+V_cholerae	46	C010744	0.00570827717118615	1.0	False		polyprenyl-phosphate transporter
+V_cholerae	47	C005603	0.005589173267264613	1.0	False	mltG	endolytic transglycosylase MltG
+V_cholerae	48	C011904	0.004298199857477468	1.0	True	vasI	type VI secretion system-associated protein VasI
+V_cholerae	49	C012641	0.00412560342216678	1.0	True	ybgE	cyd operon protein YbgE
+V_cholerae	50	C068703	0.0040868017093479815	1.0	True		J domain-containing protein

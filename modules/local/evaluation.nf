@@ -92,3 +92,20 @@ process REPORT {
     make_report.py --qc ${qc} --mlst ${mlst} --candidates ${candidates} --out assay_design_report.html
     """
 }
+
+process TOXIN_CARRIERS {
+    tag "BLAST alleles"
+    input:
+    path groups
+    path candidates
+    path fasta
+    path db
+    output:
+    path 'target_groups_refined.tsv', emit: groups
+    path 'toxin_carriers.tsv', emit: log
+    script:
+    """
+    toxin_carriers.py --groups ${groups} --candidates ${candidates} --db ${db}/genomes --fasta ${fasta} \\
+        --min_id ${params.toxin_min_id} --min_cov ${params.toxin_min_cov} --threads ${task.cpus}
+    """
+}

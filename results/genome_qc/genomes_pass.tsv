@@ -1,0 +1,389 @@
+accession	label	role	organism	strain	level	n_contigs	contig_n50	genome_size	gc	checkm_completeness	checkm_contamination	ani_status	ani_best	country	isolation_source	collection_date	median_ani_same_label	qc_pass	qc_reason
+GCF_000196095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus RIMD 2210633	RIMD 2210633 substr. RIMD 2210633	Complete Genome	2	3288558	5165770	45.5	99.49	0.6	species_match	98.54				98.45	True	
+GCF_000706965.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN007460	Contig	58	418110	5089463	45.5	99.91	0.6	species_match	98.45	USA	stool	2013-08-07	98.45	True	
+GCF_000707245.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN001617	Contig	40	386259	5200027	45.0	99.55	1.35	species_match	98.44	USA	not provided	1997	98.42	True	
+GCF_000707265.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN012493	Contig	47	329201	5123258	45.0	99.61	1.48	species_match	98.51	USA	oyster	2010	98.49	True	
+GCF_000878705.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	10-4246	Contig	76	423840	5098304	45.5	99.91	0.64	species_match	98.45	Canada	clinical sample	2006	98.43	True	
+GCF_000975195.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	04-2551	Scaffold	85	339951	5187612	45.5	99.49	1.45	species_match	98.54	Canada	missing	2004	98.43	True	
+GCF_001006195.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	10-4255	Scaffold	197	239950	5091364	45.5	98.98	1.69	species_match	98.33	Canada	not collected	2006	98.27	True	
+GCF_001608705.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	A0EZ713	Scaffold	42	461183	5151966	45.0	99.59	1.63	species_match	98.43	Canada	clinical sample from patient with gastroenteritis	2000	98.41	True	
+GCF_001696115.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN001174	Contig	88	122650	5148437	45.0	99.59	1.9	species_match	98.44	USA	oyster	2004	98.41	True	
+GCF_001727185.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN011153	Contig	139	168542	5098402	45.5	99.43	1.47	species_match	98.34	USA	oyster	2007-11	98.34	True	
+GCF_001727245.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CFSAN011159	Contig	172	183086	5084933	45.0	98.87	1.16	species_match	98.31	USA	oyster	2007-11	98.3	True	
+GCF_001727655.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CDC_K5279	Contig	93	245528	5172883	45.0	99.69	1.99	species_match	98.66	USA	stool	missing	98.51	True	
+GCF_001728255.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CDC_K5067	Contig	143	150907	5028582	45.5	99.43	1.24	species_match	98.34	USA	stool	2007-04-28	98.37	True	
+GCF_001895505.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	100135	Contig	33	478263	5034037	45.5	99.68	0.71	species_match	98.5	China	stool	2010-10-24	98.43	True	
+GCF_001895585.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	100139	Scaffold	61	604186	5034473	45.5	99.54	0.71	species_match	98.51	China	stool	2014-07-25	98.43	True	
+GCF_002150155.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	xtf27	Contig	74	645623	5236301	45.0	98.73	0.87	species_match	98.54	China	Stewed chicken	2013	98.43	True	
+GCF_002209775.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	MAVP74	Contig	37	579011	5175158	45.0	99.46	0.73	species_match	98.5	not applicable	not applicable	2014	98.41	True	
+GCF_002220935.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	G6928	Contig	42	385344	5215544	45.0	99.72	1.2	species_match	98.52	not applicable	oyster	2015	98.42	True	
+GCF_002221145.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CTVP43C	Contig	41	314858	5069257	45.5	98.26	1.2	species_match	98.55	missing	stool	2013	98.49	True	
+GCF_002880295.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	NB13	Contig	79	398758	5477816	45.0	98.7	2.19	species_match	98.56	Malaysia	hepatopancreas	2017	98.43	True	
+GCF_003056645.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VPF-4	Contig	87	402137	5110628	45.5	99.38	0.63	species_match	98.54	Lebanon	missing	2017-08-02	98.45	True	
+GCF_004121095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	ML8	Contig	49	309464	5377213	45.0	98.95	3.0	species_match	98.56	Malaysia	Aquaculture pond water	2017-11-16	98.49	True	
+GCF_006371625.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	E4_10	Contig	139	216437	5117228	45.5	97.51	3.61	species_match	98.52	China	fish	2014	98.45	True	
+GCF_006372185.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	D6_8	Contig	111	392052	4993177	45.5	98.72	1.35	species_match	98.56	China	fish	2014	98.46	True	
+GCF_006373315.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	C7_1	Contig	188	94082	5131669	45.0	98.6	3.15	species_match	98.55	China	water	2014	98.47	True	
+GCF_006373345.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	C6_9	Contig	96	285111	5304076	45.0	98.72	3.39	species_match	98.51	China	fish	2014	98.39	True	
+GCF_006373545.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	C5_7	Contig	140	157091	5094119	45.5	99.52	1.05	species_match	98.54	China	fish	2014	98.46	True	
+GCF_006374095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	C4_2	Contig	119	257980	5045524	45.5	98.41	0.57	species_match	98.52	China	fish	2014	98.49	True	
+GCF_006383445.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP150615	Contig	32	568816	5032301	45.0	99.68	0.71	species_match	98.51	China	clinic	2015-08-03	98.43	True	
+GCF_009390195.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	HZ17-157	Contig	127	114991	5047967	45.5	99.31	0.92	species_match	98.35	China	stool	2017	98.33	True	
+GCF_009883855.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	20140829008-1	Complete Genome	4	3358530	5420599	45.5	97.71	2.29	species_match	98.5	China	AHPND infected Litopenaeus vannamei	2014-08-29	98.43	True	
+GCF_014057865.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP365	Contig	45	484447	5265334	45.0	99.52	2.27	species_match	98.51	China	stool	2013	98.47	True	
+GCF_014836305.2	V_parahaemolyticus	target	Vibrio parahaemolyticus	M0904	Contig	30	1261106	5812434	45.5	97.45	3.95	species_match	98.43	Mexico	hepatopancreas	2013-08-27	98.4	True	
+GCF_022290675.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	PV221	Scaffold	112	162813	5059699	45.5	97.15	1.38	species_match	98.5	Colombia	Continental Water	2019-04-22	98.46	True	
+GCF_024530955.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	BI-4H	Contig	42	507584	5170040	45.5	98.44	1.77	species_match	98.55	Mauritius	missing	2018-04-18	98.47	True	
+GCF_024745055.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	ISF-270-13	Contig	135	119550	5192289	45.0	98.52	1.56	species_match	98.51	Ecuador	raw shrimp	2017	98.43	True	
+GCF_027277725.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	B3	Contig	78	557980	5336678	45.0	98.3	1.93	species_match	98.51	China	hepatopancreas	2022-03	98.45	True	
+GCF_028309885.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	PH05	Contig	27	727718	4952408	45.5	98.29	0.93	species_match	98.54	Philippines	Shrimp Culture Pond	2014-05-16	98.45	True	
+GCF_028609665.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	HZ-52	Complete Genome	5	3471189	5558084	45.5	97.7	2.02	species_match	98.52	China	shrimp	2016-09-01	98.45	True	
+GCF_028615355.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	SH10-3	Scaffold	242	321425	5277558	45.0	97.42	4.32	species_match	98.48	China	feces	2018-01	98.23	True	
+GCF_028617355.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	28-2	Contig	42	734965	4923926	45.5	98.47	0.67	species_match	98.52	China	feces	2019-03	98.46	True	
+GCF_028617935.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	F14-2	Contig	82	338919	5438856	45.0	98.39	2.16	species_match	98.43	China	feces	2019-03	98.32	True	
+GCF_030028765.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	JX-FB-vp57	Contig	43	461814	5100867	45.5	99.31	0.6	species_match	98.55	China	not applicable	2021-08-24	98.43	True	
+GCF_030263155.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	B1-43	Scaffold	61	647068	5076663	45.5	98.55	1.91	species_match	98.52	China	missing	2017-08	98.44	True	
+GCF_031703585.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CCO1A-12	Scaffold	41	606825	4941153	45.5	98.61	0.76	species_match	98.46	USA	oyster	2022-10-26	98.42	True	
+GCF_034439095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	BJFT2021VP3	Contig	47	288813	5091152	45.5	99.32	0.6	species_match	98.55	China		2021-07-25	98.43	True	
+GCF_034480135.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	BM21A	Complete Genome	2	3436014	5207180	45.5	96.4	1.91	species_match	98.5	Colombia	Anadara tuberculosa	2021-01	98.39	True	
+GCF_034929705.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	LCU-VP340	Contig	65	427559	4979807	45.5	97.42	0.72	species_match	98.52	China	hepatopancreas; aquaculture farm	2023-02-13	98.45	True	
+GCF_036443055.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2722	Scaffold	46	322465	5108076	45.5	99.32	0.6	species_match	98.54	China	feces	2022-10-06	98.44	True	
+GCF_037164615.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2022646	Scaffold	37	450117	5054052	45.0	99.59	0.85	species_match	98.35	China	feces	2022-07-16	98.33	True	
+GCF_037168385.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2023469	Contig	77	164294	5063196	45.0	99.05	1.16	species_match	98.55	China	feces	2023-08-01	98.48	True	
+GCF_037195965.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	vp-CIS7-1	Contig	185	194415	5073899	45.5	97.74	1.71	species_match	98.51	China	shrimp	2023	98.42	True	
+GCF_037626665.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	MAVP-104	Contig	59	207976	5110818	45.5	99.91	0.6	species_match	98.44	USA	feces	2015	98.39	True	
+GCF_037627385.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	MAVP-45	Scaffold	33	561936	5113278	45.5	99.91	0.6	species_match	98.45	USA	feces	2013	98.41	True	
+GCF_037627445.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	MAVP-38	Contig	73	260888	5109789	45.5	99.91	0.6	species_match	98.44	USA	feces	2013	98.42	True	
+GCF_040010545.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2022394	Scaffold	41	432705	5125495	45.0	99.59	0.85	species_match	98.35	China	patient	2022	98.33	True	
+GCF_040010635.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2021408	Contig	108	265878	5054954	45.5	98.86	1.98	species_match	98.55	China	patient	2021	98.5	True	
+GCF_041983325.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	763-97	Contig	55	288612	5164823	45.5	99.49	1.75	species_match	98.54	Peru	clinical	1997	98.45	True	
+GCF_041983525.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	784-98	Contig	89	154581	5185027	45.0	99.32	1.15	species_match	98.55	Peru	clinical	1998	98.4	True	
+GCF_043497095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	AHPND-VP12	Scaffold	134	254335	5153337	45.5	98.73	2.76	species_match	98.5	Mexico	water	2021	98.46	True	
+GCF_048884145.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	LVP44	Scaffold	49	1088196	4998103	45.5	98.74	0.79	species_match	98.5	China	tissue	2015	98.39	True	
+GCF_051020655.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	WIC01-5-VP	Contig	56	528670	5246442	45.0	99.72	0.83	species_match	98.54	USA	water	2019-05-21	98.43	True	
+GCF_054174785.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	CB-S12-1	Contig	87	528649	5015345	45.5	98.28	1.26	species_match	98.5	China	missing	2025-03-10	98.45	True	
+GCF_054174985.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP-X8	Contig	255	533975	5275209	45.0	99.87	1.44	species_match	98.5	China	missing	2025-02-18	98.4	True	
+GCF_054329985.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	S2021517	Scaffold	44	312489	5111719	45.5	99.32	0.6	species_match	98.54	China	feces	2021-09-08	98.46	True	
+GCF_055284435.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	SZ-V223	Contig	65	321631	5235939	45.0	98.09	2.87	species_match	98.47	China	shrimp1	2024-06-11	98.46	True	
+GCF_055638675.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	LN041110202300027	Contig	64	426511	5102353	45.5	98.86	0.6	species_match	98.54	China	missing	2023	98.45	True	
+GCF_056386145.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VA171	Contig	67	284699	5215070	45.0	98.56	2.48	species_match	98.55	China		2025-12	98.45	True	
+GCF_056683015.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP45	Contig	30	559437	4907503	45.5	97.72	0.84	species_match	98.52	Pakistan		2024-01-08	98.45	True	
+GCF_058311535.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP_2022_env_51	Contig	34	629648	5003020	45.5	98.53	0.94	species_match	98.53	China	missing	2022-05-10	98.46	True	
+GCF_058312235.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	VP_2022_env_14	Scaffold	64	150220	4937727	45.5	97.08	1.12	species_match	98.57	China	missing	2022-07-11	98.47	True	
+GCF_059068935.1	V_parahaemolyticus	target	Vibrio parahaemolyticus		Scaffold	68	405784	5109722	45.5	97.55	1.73	species_match	98.53	China		2025-09-05	98.42	True	
+GCF_059838125.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	Vp-DG1-7	Scaffold	55	734648	5185444	45.0	98.57	1.24	species_match	98.49	China	GuangDong	2025-10-30	98.35	True	
+GCF_060054545.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	F23FR053	Contig	51	302442	5194909	45.5	99.32	0.63	species_match	98.54	China	clinical samples	2023	98.47	True	
+GCF_060055445.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	F23FR029	Contig	42	425459	5126210	45.5	99.32	0.6	species_match	98.54	China	clinical samples	2023	98.45	True	
+GCF_060056545.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	F23FR001	Contig	41	425501	5119688	45.5	99.27	0.6	species_match	98.54	China	clinical samples	2023	98.46	True	
+GCF_060207525.1	V_parahaemolyticus	target	Vibrio parahaemolyticus		Contig	98	207541	5383289	45.5	98.74	2.21	species_match	98.53	China	Estuarine surface seawater	2024-08-08	98.32	True	
+GCF_060207845.1	V_parahaemolyticus	target	Vibrio parahaemolyticus		Contig	56	406676	5318000	45.0	98.88	2.19	species_match	98.56	China	Estuarine surface seawater	2024-10-12	98.47	True	
+GCF_060480095.1	V_parahaemolyticus	target	Vibrio parahaemolyticus	PNUSAV006510	Contig	64	253891	5041820	45.5	98.28	1.47	species_match	98.34	USA	oyster homogenized tissue dilution	2024-08	98.3	True	
+GCF_905331705.1	V_parahaemolyticus	target	Vibrio parahaemolyticus 10290		Contig	37	411517	5051817	45.5	98.49	1.71	species_match	98.52	China	human	2016	98.45	True	
+GCF_000039765.1	V_vulnificus	target	Vibrio vulnificus CMCP6	CMCP6	Complete Genome	2	3281866	5126696	46.5	99.34	0.42	species_match	98.21				97.15	True	
+GCF_000009745.1	V_vulnificus	target	Vibrio vulnificus YJ016	YJ016	Complete Genome	3	3354505	5260086	46.5	99.31	0.51	species_match	98.14				97.25	True	
+GCF_000959765.1	V_vulnificus	target	Vibrio vulnificus	SC9740	Contig	118	319216	4971258	46.5	96.41	2.63	species_match	98.45	South Korea	seawater	2011-03-27	96.46	True	
+GCF_001653775.1	V_vulnificus	target	Vibrio vulnificus	FORC_016	Complete Genome	2	3234424	5072369	46.5	97.83	1.7	species_match	98.04	South Korea	blood sample	2009-07-31	97.25	True	
+GCF_001889185.1	V_vulnificus	target	Vibrio vulnificus	S2-22	Scaffold	117	164963	4899910	47.0	96.74	0.57	species_match	98.19	missing	missing	missing	97.19	True	
+GCF_001890565.1	V_vulnificus	target	Vibrio vulnificus	DAL-79040	Contig	47	553895	4860954	47.0	99.12	1.04	species_match	98.09	USA	clinical	1996-03-10	97.2	True	
+GCF_001890585.1	V_vulnificus	target	Vibrio vulnificus	ATL-9824	Scaffold	115	182826	4914691	47.0	96.99	0.92	species_match	98.16	USA	clinical	1994-11-06	97.2	True	
+GCF_002073095.1	V_vulnificus	target	Vibrio vulnificus	VN-0101	Contig	143	80366	5003990	46.5	98.17	2.08	species_match	98.7	Germany	seawater	2010	96.53	True	
+GCF_002073135.1	V_vulnificus	target	Vibrio vulnificus	VN-0108	Contig	137	140064	4910487	46.5	98.17	1.94	species_match	98.7	Germany	missing	2010	96.7	True	
+GCF_002265325.1	V_vulnificus	target	Vibrio vulnificus	WAPHLVBRA00007	Contig	136	287502	5089923	46.5	99.2	0.88	species_match	98.59	USA	environmental swab	2016-11	96.52	True	
+GCF_002278455.1	V_vulnificus	target	Vibrio vulnificus	WAPHLVBRA00010	Contig	240	288445	5111966	46.5	99.2	1.98	species_match	98.58	USA	tilapia	2016-11	96.48	True	
+GCF_002903645.1	V_vulnificus	target	Vibrio vulnificus	106-2A	Contig	138	223045	4947438	46.5	97.23	2.82	species_match	97.96	USA	Oyster	missing	97.07	True	
+GCF_002903735.1	V_vulnificus	target	Vibrio vulnificus Env1	Env1	Contig	239	199606	4850197	46.5	97.54	1.67	species_match	98.77	USA	Oyster	2005	96.69	True	
+GCF_004214385.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18050	Contig	99	210035	4957444	46.5	97.78	2.11	species_match	98.48	USA	estuarine water	2007-07	96.69	True	
+GCF_004214575.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18034	Contig	63	344960	4823242	46.5	98.12	1.78	species_match	98.57	USA	estuarine water	2006-09	96.54	True	
+GCF_004214765.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18041	Contig	82	235674	5412903	46.5	96.51	2.56	species_match	98.52	USA	estuarine water	2007-05	96.54	True	
+GCF_004215005.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18056	Contig	44	304520	4929131	47.0	99.28	1.29	species_match	98.2	USA	estuarine water	2006-10	97.21	True	
+GCF_004215045.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18057	Contig	84	183638	4931207	46.5	98.08	2.13	species_match	98.57	USA	estuarine water	2007-06	96.69	True	
+GCF_004215235.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18029	Contig	95	136022	4793233	46.5	95.14	2.46	species_match	98.6	USA	estuarine water	2007-06	96.54	True	
+GCF_004215355.1	V_vulnificus	target	Vibrio vulnificus	VA-WGS-18022	Contig	65	270380	4845231	46.5	98.17	2.01	species_match	98.59	USA	estuarine water	2007-06	96.56	True	
+GCF_004302935.1	V_vulnificus	target	Vibrio vulnificus	CECT 5763	Contig	230	49072	4955829	46.5	96.76	1.34	species_match	98.72	Spain	Eel tank water	2002	96.73	True	
+GCF_011754395.1	V_vulnificus	target	Vibrio vulnificus	V.fA102	Contig	3	3189772	5069022	47.0	99.58	1.13	species_match	98.26	missing		missing	97.25	True	
+GCF_014525285.1	V_vulnificus	target	Vibrio vulnificus	06-2450	Contig	3	1850698	5084480	47.0	97.15	0.79	species_match	98.0	missing	missing	missing	97.12	True	
+GCF_016094415.1	V_vulnificus	target	Vibrio vulnificus	WAPHLVBRA00019	Contig	125	205594	5042917	46.5	98.75	1.3	species_match	98.2	USA	environmental swab	2017-07	97.08	True	
+GCF_020251815.1	V_vulnificus	target	Vibrio vulnificus	IRLE0008	Contig	97	117298	4802108	46.5	98.04	0.98	species_match	98.71	USA		2018-09	96.69	True	
+GCF_020251845.1	V_vulnificus	target	Vibrio vulnificus	IRLE0013	Contig	82	175620	4948883	46.5	97.77	1.69	species_match	98.62	USA		2018-09	96.69	True	
+GCF_020251895.1	V_vulnificus	target	Vibrio vulnificus	IRLE0080	Contig	65	334537	4946113	46.5	98.43	2.34	species_match	98.57	USA		2019-06	96.54	True	
+GCF_020251965.1	V_vulnificus	target	Vibrio vulnificus	IRLE0017	Contig	83	196770	4829208	47.0	98.21	1.54	species_match	98.52	USA		2018-09	96.56	True	
+GCF_020252125.1	V_vulnificus	target	Vibrio vulnificus	IRLA0153	Contig	60	209908	5028102	46.5	98.84	1.36	species_match	98.24	USA		2019-07	97.2	True	
+GCF_020252145.1	V_vulnificus	target	Vibrio vulnificus	IRLA0152	Contig	57	270404	4841903	47.0	99.38	0.74	species_match	98.21	USA		2019-07	97.2	True	
+GCF_020252285.1	V_vulnificus	target	Vibrio vulnificus	OH0023	Contig	78	200783	5060645	47.0	99.38	1.14	species_match	98.2	USA		2018-10	97.18	True	
+GCF_021022985.1	V_vulnificus	target	Vibrio vulnificus	ELK 175	Scaffold	113	416242	5052743	47.0	97.71	3.22	species_match	98.63	Nigeria	shoreline saltwater	2016-10-31	96.73	True	
+GCF_022808475.1	V_vulnificus	target	Vibrio vulnificus	CUVETCC2	Contig	120	343931	5152397	46.5	99.08	1.52	species_match	98.21	Thailand	missing	2021-06	97.2	True	
+GCF_030144025.1	V_vulnificus	target	Vibrio vulnificus	CICESE-349	Contig	177	271587	4991169	46.5	98.8	1.68	species_match	98.08	Mexico		not collected	97.2	True	
+GCF_030144105.1	V_vulnificus	target	Vibrio vulnificus	CICESE-332	Contig	129	172928	4918063	46.5	98.71	2.38	species_match	98.52	Mexico		not collected	96.71	True	
+GCF_031702905.1	V_vulnificus	target	Vibrio vulnificus	CK1A-14	Scaffold	69	196861	4961421	47.0	99.51	1.28	species_match	98.21	USA	water	2022-10-26	97.18	True	
+GCF_036698325.1	V_vulnificus	target	Vibrio vulnificus	VVA6	Scaffold	231	190753	5414254	46.5	99.38	2.66	species_match	98.17	Thailand	missing	2014-01-01	97.17	True	
+GCF_037402835.1	V_vulnificus	target	Vibrio vulnificus	Puj1	Contig	57	280612	4851126	46.5	98.15	0.9	species_match	98.51	Spain	environmental water	2023-04-23	96.51	True	
+GCF_039833975.1	V_vulnificus	target	Vibrio vulnificus	S1.4	Scaffold	102	193239	4961635	47.0	99.09	1.28	species_match	98.83	Thailand	sea cage sediment	2012-02/2012-09	97.18	True	
+GCF_039834155.1	V_vulnificus	target	Vibrio vulnificus	VVA9	Scaffold	261	129408	5455159	46.5	99.06	3.43	species_match	99.14	Thailand	diseased fish	2012-02/2012-09	97.17	True	
+GCF_040239415.1	V_vulnificus	target	Vibrio vulnificus	S6	Contig	120	422631	5173588	46.5	98.82	1.75	species_match	98.2	China	tissue	2019	97.2	True	
+GCF_040239435.1	V_vulnificus	target	Vibrio vulnificus	S20	Contig	85	398228	4935627	47.0	99.48	0.81	species_match	98.21	China	tissue	2019	97.2	True	
+GCF_040239865.1	V_vulnificus	target	Vibrio vulnificus	S18	Scaffold	99	418439	4969000	47.0	99.51	0.93	species_match	98.22	China	tissue	2019	97.2	True	
+GCF_040239925.1	V_vulnificus	target	Vibrio vulnificus	S12	Contig	2	3181783	5049897	47.0	99.37	0.71	species_match	97.33	China	tissue	2019	96.87	True	
+GCF_040240105.1	V_vulnificus	target	Vibrio vulnificus	S15	Contig	91	264715	4971049	46.5	99.37	0.71	species_match	97.31	China	tissue	2019	96.82	True	
+GCF_040240205.1	V_vulnificus	target	Vibrio vulnificus	S19	Contig	109	424526	4936461	46.5	99.09	0.76	species_match	98.81	China	tissue	2019	97.2	True	
+GCF_041647775.1	V_vulnificus	target	Vibrio vulnificus	SUKU_G2	Contig	209	216458	5214400	46.5	98.54	2.52	species_match	98.17	Thailand		2014-09-24	97.04	True	
+GCF_044005795.1	V_vulnificus	target	Vibrio vulnificus	NHCXV-109A	Scaffold	203	184916	4986907	47.0	99.51	1.09	species_match	98.25	Bangladesh	Marine Sediments, Water	2022-12-16	97.18	True	
+GCF_047315125.1	V_vulnificus	target	Vibrio vulnificus	Vv21	Contig	178	199510	5087689	47.0	99.25	1.52	species_match	98.12	China	food	2016-10-17	97.18	True	
+GCF_051020745.1	V_vulnificus	target	Vibrio vulnificus	BRO01-12-VV	Contig	89	209380	4796079	46.5	96.62	1.3	species_match	98.6	USA	water	2019-08-19	96.53	True	
+GCF_051522725.1	V_vulnificus	target	Vibrio vulnificus	18-VB00420	Contig	182	199740	4903299	46.5	97.88	1.03	species_match	97.07	Germany	environmental	2018	97.06	True	
+GCF_051522815.1	V_vulnificus	target	Vibrio vulnificus	18-VB00245	Contig	250	141832	4974894	46.5	97.7	1.12	species_match	97.11	Germany	environmental	2017	97.3	True	
+GCF_051522835.1	V_vulnificus	target	Vibrio vulnificus	18-VB00242	Contig	271	98264	5149330	46.5	98.05	1.9	species_match	97.12	Germany	environmental	2017	97.18	True	
+GCF_051522955.1	V_vulnificus	target	Vibrio vulnificus	18-VB00194	Contig	173	154727	4909007	47.0	97.74	1.12	species_match	97.1	Germany	environmental	2017	97.23	True	
+GCF_051523055.1	V_vulnificus	target	Vibrio vulnificus	19-VB00380	Contig	225	105902	5071435	46.5	97.63	1.72	species_match	97.12	Germany	environmental	1999	97.18	True	
+GCF_051523635.1	V_vulnificus	target	Vibrio vulnificus	18-VB00607	Contig	237	134538	4984234	46.5	97.72	1.12	species_match	97.1	Germany	environmental	2017	97.18	True	
+GCF_051523715.1	V_vulnificus	target	Vibrio vulnificus	21-VB00149	Contig	215	220661	4926217	46.5	98.51	1.48	species_match	97.14	Germany	environmental	2010	97.09	True	
+GCF_051523755.1	V_vulnificus	target	Vibrio vulnificus	21-VB00147	Contig	282	113991	5106460	46.5	98.34	1.98	species_match	97.04	Germany	environmental	2011	97.11	True	
+GCF_051523795.1	V_vulnificus	target	Vibrio vulnificus	21-VB00146	Contig	270	167941	5140526	46.5	97.8	1.84	species_match	96.88	Germany	environmental	2011	96.98	True	
+GCF_051523975.1	V_vulnificus	target	Vibrio vulnificus	21-VB00131	Contig	198	249258	4924189	46.5	98.51	1.48	species_match	97.14	Germany	environmental	2010	97.12	True	
+GCF_051592325.1	V_vulnificus	target	Vibrio vulnificus	MMRF1744	Contig	77	216478	4875217	47.0	99.25	1.08	species_match	98.02	India	marine water	2020-05-30	97.18	True	
+GCF_052823585.1	V_vulnificus	target	Vibrio vulnificus	BaltVib9-S-1	Contig	250	130989	5048419	46.5	97.89	2.95	species_match	98.67	Germany	Sediment, Baltic Sea	2021-08-14	96.48	True	
+GCF_052823825.1	V_vulnificus	target	Vibrio vulnificus	BaltVib20-W-35	Contig	269	101200	5064475	46.5	97.18	1.36	species_match	97.09	Sweden	water, Baltic Sea	2021-08-28	97.18	True	
+GCF_052823985.1	V_vulnificus	target	Vibrio vulnificus	BaltVib20-S-70	Contig	126	504197	5151668	46.5	98.55	1.94	species_match	98.59	Sweden	Sediment, Baltic Sea	2021-08-28	96.53	True	
+GCF_052824105.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-Z-26	Contig	232	108071	5231479	46.5	96.03	2.04	species_match	97.03	Poland	Zostera marina, Baltic Sea	2021-08-20	97.07	True	
+GCF_052824145.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-W-68	Contig	275	111266	5064833	46.5	97.18	1.36	species_match	97.09	Poland	water, Baltic Sea	2021-08-20	97.18	True	
+GCF_052824205.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-W-11	Contig	265	115142	5204983	46.5	96.5	1.7	species_match	97.03	Poland	water, Baltic Sea	2021-08-20	97.07	True	
+GCF_052824285.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-9	Contig	239	95630	5085061	46.5	97.1	1.87	species_match	97.05	Poland	Sediment, Baltic Sea	2021-08-20	97.07	True	
+GCF_052824345.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-86	Contig	184	155303	4849878	46.5	97.86	1.39	species_match	98.62	Poland	Sediment, Baltic Sea	2021-08-20	96.5	True	
+GCF_052824445.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-79	Contig	288	170222	5118571	46.5	97.78	1.54	species_match	97.0	Poland	Sediment, Baltic Sea	2021-08-20	97.06	True	
+GCF_052824705.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-59	Contig	261	119566	5165973	46.5	96.7	1.87	species_match	97.05	Poland	Sediment, Baltic Sea	2021-08-20	97.06	True	
+GCF_052824725.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-58	Contig	172	261734	5032173	46.5	97.54	1.12	species_match	97.12	Poland	Sediment, Baltic Sea	2021-08-20	97.18	True	
+GCF_052824745.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-56	Contig	272	92422	5099530	46.5	97.18	1.37	species_match	97.08	Poland	Sediment, Baltic Sea	2021-08-20	97.18	True	
+GCF_052827865.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-17	Contig	219	137747	4870845	46.5	97.58	2.06	species_match	98.71	Poland	Sediment, Baltic Sea	2021-08-20	96.55	True	
+GCF_052827905.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-15	Contig	147	153359	4839567	46.5	97.6	1.02	species_match	98.65	Poland	Sediment, Baltic Sea	2021-08-20	96.58	True	
+GCF_052828005.1	V_vulnificus	target	Vibrio vulnificus	BaltVib12-S-100	Contig	232	175141	4916841	46.5	97.8	2.06	species_match	98.63	Poland	Sediment, Baltic Sea	2021-08-20	96.51	True	
+GCF_061213725.1	V_vulnificus	target	Vibrio vulnificus	sgVvulnf003	Contig	62	211125	4778817	47.0	98.86	0.68	species_match	98.21	Singapore	Clinical sample, Singapore	2016-12-12	97.09	True	
+GCF_061213735.1	V_vulnificus	target	Vibrio vulnificus	sgVvulnf010	Contig	66	309296	4864635	47.0	99.12	1.64	species_match	98.22	Singapore	Clinical sample, Singapore	2022-08-24	97.19	True	
+GCF_061597415.1	V_vulnificus	target	Vibrio vulnificus	sgVvulnf009	Contig	43	227290	4784252	47.0	99.5	1.09	species_match	98.29	Singapore	Clinical sample, Singapore	2021-11-21	97.19	True	
+GCF_900460445.1	V_vulnificus	target	Vibrio vulnificus	NCTC11066	Contig	2	3205520	4931892	47.0	98.01	1.71	species_match	98.57	USA	Corneal ulcer	1964	96.59	True	
+GCF_000006745.1	V_cholerae	target	Vibrio cholerae O1 biovar El Tor str. N16961	N16961	Complete Genome	2	2961149	4033464	47.5	97.79	0.24	species_match	99.37				98.41	True	
+GCF_000016245.1	V_cholerae	target	Vibrio cholerae O395	O395	Complete Genome	2	3024069	4132319	47.5	99.29	0.24	species_match	99.98				98.4	True	
+GCF_000220765.2	V_cholerae	target	Vibrio cholerae HE39	HE39	Contig	16	644573	3937798	47.5	98.69	0.4	species_match	98.15				98.14	True	
+GCF_000234945.1	V_cholerae	target	Vibrio cholerae HC-21A1	HC-21A1	Scaffold	133	126837	4030433	47.5	99.34	0.24	species_match	99.36				98.43	True	
+GCF_000302875.1	V_cholerae	target	Vibrio cholerae HC-55A1	HC-55A1	Scaffold	243	51745	3932130	48.0	98.86	0.59	species_match	98.04				98.15	True	
+GCF_000305095.2	V_cholerae	target	Vibrio cholerae HC-77A1	HC-77A1	Scaffold	134	168949	4040127	47.5	99.63	0.3	species_match	99.36				98.41	True	
+GCF_000305135.2	V_cholerae	target	Vibrio cholerae HE-46	HE-46	Scaffold	120	109742	3874516	47.5	98.82	0.54	species_match	98.14				98.18	True	
+GCF_000710455.1	V_cholerae	target	Vibrio cholerae O1 biovar El Tor	Ogawa RND19191	Contig	179	97167	4005480	47.5	99.63	0.24	species_match	99.37	Russia	stool	2010-07-01	98.4	True	
+GCF_000788425.1	V_cholerae	target	Vibrio cholerae	2010AA-142	Scaffold	199	80598	4026654	47.5	99.29	0.34	species_match	99.3	Haiti	stool	2010-11-09	98.42	True	
+GCF_000788515.1	V_cholerae	target	Vibrio cholerae	2012Env-25	Scaffold	222	61945	3965905	47.5	99.06	1.48	species_match	98.24	Haiti	Water, Environmental	2012-04-24	98.28	True	
+GCF_001030035.1	V_cholerae	target	Vibrio cholerae	YN89004	Scaffold	80	177580	3950281	47.5	99.39	0.24	species_match	99.36	China	missing	1989-10-07	98.4	True	
+GCF_001186505.1	V_cholerae	target	Vibrio cholerae O1	EM-1652A	Contig	68	299304	4052192	47.5	99.63	0.24	species_match	99.36	Bangladesh	pond water	2011-04-04	98.4	True	
+GCF_001186785.1	V_cholerae	target	Vibrio cholerae O1	NHCC-05	Contig	102	235769	4063046	47.5	99.1	0.24	species_match	99.34	Bangladesh	stool	2010-10-11	98.4	True	
+GCF_001186985.1	V_cholerae	target	Vibrio cholerae O1	NHCM-017	Contig	212	111073	4270351	47.0	99.53	0.76	species_match	99.34	Bangladesh	stool	2011-04-26	98.37	True	
+GCF_001255575.1	V_cholerae	target	Vibrio cholerae	A6	Scaffold	67	349494	3998598	47.5	99.63	0.24	species_match	99.34	Indonesia	not applicable	1957	98.41	True	
+GCF_001259135.1	V_cholerae	target	Vibrio cholerae	4605	Scaffold	160	79624	4018974	47.5	99.5	0.24	species_match	99.33	India	not applicable	2007	98.36	True	
+GCF_001857285.1	V_cholerae	target	Vibrio cholerae	692-79	Contig	104	249947	3938077	47.5	99.1	1.28	species_match	98.14	USA	water	1979	98.21	True	
+GCF_001860385.1	V_cholerae	target	Vibrio cholerae O1	CMR013	Scaffold	182	71819	4034667	47.5	99.47	0.7	species_match	99.35	Cameroon	missing	2011-02-23	98.36	True	
+GCF_002076455.1	V_cholerae	target	Vibrio cholerae	OO4	Contig	99	235742	4025417	47.5	99.63	0.24	species_match	99.36	Tanzania	stool	2015-08	98.41	True	
+GCF_002076575.1	V_cholerae	target	Vibrio cholerae	O3S	Scaffold	103	215439	4022861	47.5	99.63	0.24	species_match	99.37	Tanzania	stool	2015-10	98.41	True	
+GCF_002097835.1	V_cholerae	target	Vibrio cholerae	CISM_770180.8	Contig	96	212820	4190491	47.5	99.63	0.64	species_match	99.34	Mozambique	stool	missing	98.42	True	
+GCF_002098995.1	V_cholerae	target	Vibrio cholerae	CISM_0018	Contig	111	235697	4036015	47.5	99.63	0.24	species_match	99.36	Mozambique	stool	2002-05-20	98.43	True	
+GCF_002194335.1	V_cholerae	target	Vibrio cholerae O139	FC1225	Contig	97	246657	4003412	47.5	97.62	0.24	species_match	99.34	India	stool	2001	98.41	True	
+GCF_002284205.1	V_cholerae	target	Vibrio cholerae	OYP6D06	Scaffold	163	54485	4036442	47.5	98.6	3.02	species_match	98.1	USA	Oyster Pond	2009-08	98.13	True	
+GCF_003057075.1	V_cholerae	target	Vibrio cholerae	2687	Contig	125	179555	3966695	47.5	97.91	0.69	species_match	99.17	Russia	water	2015	98.37	True	
+GCF_003205685.1	V_cholerae	target	Vibrio cholerae	UG026	Scaffold	106	235776	4024131	47.5	99.63	0.24	species_match	99.36	Uganda	stool	2014-04	98.4	True	
+GCF_003205735.1	V_cholerae	target	Vibrio cholerae	UG040	Scaffold	113	215352	4036071	47.5	99.57	0.24	species_match	99.36	Uganda	stool	2015-07	98.41	True	
+GCF_003347715.1	V_cholerae	target	Vibrio cholerae	BD60	Contig	62	252001	3924379	47.5	99.24	0.96	species_match	98.35	Bangladesh	water	2013	98.34	True	
+GCF_003347755.1	V_cholerae	target	Vibrio cholerae	BD57	Contig	68	187865	3993405	47.5	99.2	1.14	species_match	98.3	Bangladesh	water	2013	98.32	True	
+GCF_003347785.1	V_cholerae	target	Vibrio cholerae	BD59	Contig	81	178899	3973511	47.5	98.55	1.93	species_match	98.16	Bangladesh	water	2013	98.09	True	
+GCF_003348535.1	V_cholerae	target	Vibrio cholerae	BD49	Contig	91	250983	4004894	47.5	99.09	2.23	species_match	98.19	Bangladesh	water	2013	98.07	True	
+GCF_003348875.1	V_cholerae	target	Vibrio cholerae	OYP7C09	Contig	75	220009	3869378	47.5	98.3	2.29	species_match	98.04	USA	Oyster Pond	2009-08	98.09	True	
+GCF_003349325.1	V_cholerae	target	Vibrio cholerae	OYP4D09	Contig	82	174729	4054009	47.5	98.71	3.02	species_match	98.12	USA	Oyster Pond	2009-08	98.06	True	
+GCF_004121895.1	V_cholerae	target	Vibrio cholerae	421_91	Contig	76	354858	4007499	47.5	98.57	0.24	species_match	99.37	Brazil	stool	1991	98.4	True	
+GCF_006802555.1	V_cholerae	target	Vibrio cholerae	A12JL5W86	Contig	123	163326	4075989	47.5	98.71	2.07	species_match	98.11	Austria	water	2012	98.06	True	
+GCF_007624155.1	V_cholerae	target	Vibrio cholerae	EL2392	Contig	160	45871	4009159	47.5	98.98	0.48	species_match	99.34	missing	missing	missing	98.35	True	
+GCF_007624655.1	V_cholerae	target	Vibrio cholerae	EL2152	Contig	125	71803	3937379	47.5	99.01	0.49	species_match	99.37	missing	missing	missing	98.35	True	
+GCF_008083245.1	V_cholerae	target	Vibrio cholerae	N2829	Scaffold	106	111798	4024683	47.5	98.71	1.03	species_match	97.79	missing	missing	missing	97.82	True	
+GCF_008083255.1	V_cholerae	target	Vibrio cholerae	N2705	Scaffold	132	103574	3994485	47.0	96.14	3.07	species_match	96.15	missing	missing	missing	96.34	True	
+GCF_008083685.1	V_cholerae	target	Vibrio cholerae	N2794	Scaffold	108	142439	3982497	47.5	96.94	1.45	species_match	96.12	missing	missing	missing	96.23	True	
+GCF_008083875.1	V_cholerae	target	Vibrio cholerae	N2785	Scaffold	147	85968	4049056	47.5	98.52	2.52	species_match	98.15	missing	missing	missing	98.07	True	
+GCF_008084235.1	V_cholerae	target	Vibrio cholerae	N2775	Scaffold	107	101977	3961910	47.5	98.39	1.26	species_match	97.89	missing	missing	missing	97.87	True	
+GCF_008087115.1	V_cholerae	target	Vibrio cholerae	VCKR3	Contig	76	636791	3969995	47.5	99.25	0.37	species_match	99.35	South Korea		2016-09-01	98.44	True	
+GCF_008269365.1	V_cholerae	target	Vibrio cholerae	120	Contig	120	218043	3970425	47.5	98.2	0.84	species_match	98.26	Russia	water	2018	98.26	True	
+GCF_008369465.1	V_cholerae	target	Vibrio cholerae	V918-19	Contig	69	688697	4076756	47.5	98.8	2.54	species_match	98.14	Germany	Wild bird	2019	98.09	True	
+GCF_008370415.1	V_cholerae	target	Vibrio cholerae	M1517	Contig	54	215849	3977537	47.5	98.59	1.7	species_match	98.37	Russia	river water	2012	98.37	True	
+GCF_009728205.1	V_cholerae	target	Vibrio cholerae	4	Contig	124	100156	4004361	47.5	98.34	0.24	species_match	99.35	Russia	missing	1994	98.41	True	
+GCF_009763825.1	V_cholerae	target	Vibrio cholerae	F9993	Complete Genome	2	3082401	4133129	47.5	97.81	0.24	species_match	99.33	Japan	missing	missing	98.42	True	
+GCF_009898195.1	V_cholerae	target	Vibrio cholerae	2290	Contig	140	348061	3930618	47.5	96.42	1.42	species_match	96.06	Brazil	Sewer	2018	96.27	True	
+GCF_013111545.1	V_cholerae	target	Vibrio cholerae	M9	Contig	92	126028	3880147	47.5	99.25	0.24	species_match	99.21	Mexico		2001	98.45	True	
+GCF_013111605.1	V_cholerae	target	Vibrio cholerae	M5	Scaffold	99	100249	4020714	47.5	98.5	0.78	species_match	98.04	Mexico		2001	98.05	True	
+GCF_013357845.1	V_cholerae	target	Vibrio cholerae	SA7G	Complete Genome	4	3004584	4347631	47.5	97.64	3.71	species_match	98.07	USA	Water sample	2004-07	98.09	True	
+GCF_014654495.1	V_cholerae	target	Vibrio cholerae	H12	Scaffold	88	170543	4027045	47.5	98.58	0.24	species_match	99.36	Qatar	stool	2017-06-20	98.39	True	
+GCF_016456655.1	V_cholerae	target	Vibrio cholerae	Vc3019	Contig	281	163719	4045779	47.5	99.01	1.46	species_match	98.32	China	shrimp	2019-04-15	98.23	True	
+GCF_019350875.1	V_cholerae	target	Vibrio cholerae	131_94	Contig	73	280624	3985038	47.5	98.61	0.24	species_match	99.36	Brazil	stool	1994	98.42	True	
+GCF_021014705.1	V_cholerae	target	Vibrio cholerae	VN-0462	Contig	109	275809	4009279	47.5	99.03	1.82	species_match	98.17	Germany	seawater	2012	98.09	True	
+GCF_021166895.1	V_cholerae	target	Vibrio cholerae	14980	Contig	223	300737	4057077	47.5	98.72	2.3	species_match	98.17	Russia	patient	2019	98.01	True	
+GCF_025505135.1	V_cholerae	target	Vibrio cholerae	E30	Contig	77	302254	3963057	47.5	99.28	0.35	species_match	97.98	Ghana	water	2016-03-04	98.03	True	
+GCF_036441555.1	V_cholerae	target	Vibrio cholerae	16-VB00033	Contig	96	154345	4167357	47.0	99.58	1.02	species_match	98.37	Germany	Mussels	2016	98.32	True	
+GCF_040253265.1	V_cholerae	target	Vibrio cholerae	CTMA__1696	Contig	92	246533	4046429	47.5	99.59	0.24	species_match	99.36	Democratic Republic of the Congo	fecal sample	2018	98.41	True	
+GCF_040253355.1	V_cholerae	target	Vibrio cholerae	CTMA__1694	Contig	100	174007	4051501	47.5	99.59	0.24	species_match	99.36	Democratic Republic of the Congo	fecal sample	2018	98.38	True	
+GCF_041413135.1	V_cholerae	target	Vibrio cholerae	VC6	Contig	2	3057686	4098385	47.5	98.65	0.24	species_match	99.36	Democratic Republic of the Congo	feces	2024-02	98.41	True	
+GCF_043757815.1	V_cholerae	target	Vibrio cholerae	M811	Complete Genome	2	2962634	4057656	47.5	99.59	0.24	species_match	99.37	Myanmar	Physical	1971	98.4	True	
+GCF_046438925.1	V_cholerae	target	Vibrio cholerae	IRLE0067	Contig	119	237835	4049234	47.5	98.0	2.44	species_match	98.0	USA		2018-09	97.89	True	
+GCF_046439395.1	V_cholerae	target	Vibrio cholerae	IRLE0050	Contig	105	137440	3847763	47.5	96.4	1.69	species_match	97.79	USA		2018-09	97.88	True	
+GCF_047525235.1	V_cholerae	target	Vibrio cholerae	MLK113	Scaffold	114	235742	4160211	47.5	99.56	0.64	species_match	99.36	Kenya	missing	2022-11-01	98.41	True	
+GCF_050572895.1	V_cholerae	target	Vibrio cholerae	RAHLVCL005	Contig	49	197265	3962111	47.5	99.71	1.76	species_match	98.31	China	feces	2025-05-21	98.34	True	
+GCF_053220585.1	V_cholerae	target	Vibrio cholerae	NOVC07	Complete Genome	4	3074294	4104956	47.5	99.56	0.54	species_match	98.32	China	clinic	2020-06-01	98.36	True	
+GCF_055523235.1	V_cholerae	target	Vibrio cholerae	MTI79	Contig	64	246323	4010280	47.5	99.56	0.24	species_match	99.36	Bangladesh	stool	2024-06-15	98.44	True	
+GCF_055797365.1	V_cholerae	target	Vibrio cholerae	S17-284	Complete Genome	2	2907092	4055096	47.5	99.02	1.68	species_match	98.1	USA		2017	98.12	True	
+GCF_060210205.1	V_cholerae	target	Vibrio cholerae	HZ202404801	Scaffold	42	268674	4083477	47.5	99.64	1.0	species_match	98.31	China	Environmental wastewater	2024-08	98.28	True	
+GCF_060210265.1	V_cholerae	target	Vibrio cholerae	HZ202401902	Scaffold	70	171659	4290769	47.5	98.94	1.56	species_match	98.2	China	Freshwater fish	2024-08	98.18	True	
+GCF_060210285.1	V_cholerae	target	Vibrio cholerae	HZ202400403	Scaffold	82	152478	4211231	47.5	98.78	2.85	species_match	98.22	China	Freshwater fish	2024-08	98.16	True	
+GCF_060210305.1	V_cholerae	target	Vibrio cholerae	JJN2024032	Scaffold	61	176981	4245283	47.5	99.24	1.04	species_match	97.98	China	Environmental wastewater	2024-08	98.03	True	
+GCF_060210325.1	V_cholerae	target	Vibrio cholerae	HZ202401801	Scaffold	46	329951	4125742	47.5	98.64	3.32	species_match	98.21	China	Environmental wastewater	2024-08	98.14	True	
+GCF_061264505.1	V_cholerae	target	Vibrio cholerae	sgVcholr068	Contig	48	229422	3893293	47.5	99.4	0.48	species_match	98.3	Singapore	Clinical sample, Singapore	2024-04-10	98.3	True	
+GCF_061267115.1	V_cholerae	target	Vibrio cholerae	sgVcholr015	Contig	101	73703	3891157	48.0	98.89	0.77	species_match	98.15	Singapore	Clinical sample, Singapore	2014-02-13	98.27	True	
+GCF_062046986.1	V_cholerae	target	Vibrio cholerae		Contig	52	513731	4024188	47.5	98.39	2.12	species_match	98.11	China	river water	2024	98.09	True	
+GCF_062058145.1	V_cholerae	target	Vibrio cholerae		Complete Genome	2	2980897	4129836	47.5	98.81	1.2	species_match	98.31	United Kingdom		2024	98.26	True	
+GCF_982375055.1	V_cholerae	target	Vibrio cholerae		Contig	124	95465	3996750	47.5	99.63	0.24	species_match	99.36	India	feces	2024-07-08	98.44	True	
+GCF_000175975.1	V_mimicus	near_neighbour	Vibrio mimicus VM603	VM603	Contig	195	69000	4350709	46.5	97.18	2.65	species_match	97.25				97.8	True	
+GCF_000736955.1	V_mimicus	near_neighbour	Vibrio mimicus	523-80	Contig	76	289250	4344362	46.0	97.18	3.37	species_match	97.25	USA	Diarrhea	1980	97.68	True	
+GCF_008083465.1	V_mimicus	near_neighbour	Vibrio mimicus	N2816	Scaffold	166	64830	4319043	46.5	97.29	2.26	species_match	97.22	missing	missing	missing	97.67	True	
+GCF_008083535.1	V_mimicus	near_neighbour	Vibrio mimicus	N2810	Scaffold	103	125276	4292615	46.5	95.62	1.95	species_match	97.29	missing	missing	missing	97.55	True	
+GCF_009764025.1	V_mimicus	near_neighbour	Vibrio mimicus	F9458	Complete Genome	2	3168974	4415541	46.5	96.97	2.81	species_match	97.28	USA	missing	missing	97.68	True	
+GCF_036889665.1	V_mimicus	near_neighbour	Vibrio mimicus	VM601	Contig	217	63451	4483255	46.0	96.28	4.23	species_match	97.34	Brazil	water	1998	96.97	True	
+GCF_036889725.1	V_mimicus	near_neighbour	Vibrio mimicus	VM602	Contig	111	254135	4331802	46.5	96.52	3.05	species_match	97.27	Brazil	water	1998	97.2	True	
+GCF_061263835.1	V_mimicus	near_neighbour	Vibrio mimicus	sgVmimcs001	Contig	55	220262	4302480	46.5	97.98	2.62	species_match	97.28	Singapore	Clinical sample, Singapore	2023-07-12	97.72	True	
+GCF_963870535.1	V_mimicus	near_neighbour	Vibrio mimicus		Contig	2	3051225	4432093	46.0	98.04	3.4	species_match	97.26	USA		not collected	97.68	True	
+GCF_963886145.1	V_mimicus	near_neighbour	Vibrio mimicus		Contig	2	3115368	4476214	46.5	97.44	4.3	species_match	97.27	not collected		not collected	97.68	True	
+GCF_000176215.1	V_metoecus	near_neighbour	Vibrio metoecus	RC341	Contig	28	300667	4008705	47.0	98.11	0.11	species_match	97.48	USA		1998	97.96	True	
+GCF_001402345.1	V_metoecus	near_neighbour	Vibrio metoecus	YB5B06	Scaffold	73	282144	3938456	47.0	99.65	0.08	species_match	97.83	USA	pond water	2009-08-01	98.05	True	
+GCF_001402495.1	V_metoecus	near_neighbour	Vibrio metoecus	YB4D01	Contig	64	253177	3982476	47.0	99.65	0.04	species_match	97.91	USA	pond water	2009-08-01	97.98	True	
+GCF_001402515.1	V_metoecus	near_neighbour	Vibrio metoecus	YB9D03	Scaffold	68	277001	3963180	47.0	99.65	0.07	species_match	97.5	USA	pond water	2009-09-01	98.09	True	
+GCF_002283805.1	V_metoecus	near_neighbour	Vibrio metoecus	OYP9D09	Scaffold	70	253754	4100806	47.0	99.61	0.21	species_match	97.39	USA	Oyster Pond	2009-09	98.05	True	
+GCF_002283845.1	V_metoecus	near_neighbour	Vibrio metoecus	OYP9B09	Scaffold	188	136802	4027326	47.0	100.0	1.54	species_match	97.53	USA	Oyster Pond	2009-09	98.09	True	
+GCF_002283915.1	V_metoecus	near_neighbour	Vibrio metoecus	OYP8H05	Contig	90	180277	4006704	47.0	99.39	0.07	species_match	97.42	USA	Oyster Pond	2009-09	98.05	True	
+GCF_002283965.1	V_metoecus	near_neighbour	Vibrio metoecus	OYP5H08	Scaffold	81	255385	3986064	47.0	99.65	0.04	species_match	97.91	USA	Oyster Pond	2009-08	98.05	True	
+GCF_002284005.1	V_metoecus	near_neighbour	Vibrio metoecus	OYP4E03	Contig	81	167594	4098312	47.0	99.21	0.21	species_match	97.39	USA	Oyster Pond	2009-08	98.03	True	
+GCF_030580635.1	V_metoecus	near_neighbour	Vibrio metoecus	ZF102	Complete Genome	4	2877945	4058791	47.0	100.0	0.17	species_match	97.35	USA	zebrafish	2023-05-08	98.0	True	
+GCF_018831165.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	BW13	Contig	70	357135	5378559	44.5	99.52	2.8	species_match	98.63	Malaysia	ballast water	2017-04-24	98.53	True	
+GCF_022398275.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	M13-18719	Scaffold	235	49019	5198330	44.5	99.55	0.59	species_match	98.5	Australia		2013-01-01/2014-01-01	98.53	True	
+GCF_024744395.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	RM-41-6	Contig	87	193719	5590557	44.5	99.6	3.28	species_match	98.55	Canada	Imported/domestic retail Oyster	2015	98.52	True	
+GCF_041950465.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	BR53	Complete Genome	5	3242443	5377924	44.5	99.6	1.39	species_match	98.57	USA		2023-08	98.53	True	
+GCF_043843015.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	2020RZ5	Contig	39	234128	5215281	44.5	98.68	1.1	species_match	98.5	not collected	Ocean	2020	98.49	True	
+GCF_043843995.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	2020RZ39	Contig	35	530481	5178685	44.5	99.6	0.75	species_match	98.47	not collected	Ocean	2020	98.49	True	
+GCF_056682715.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	R33	Contig	43	366310	5133507	44.5	99.6	1.36	species_match	98.59	Viet Nam		2024-01-22	98.61	True	
+GCF_057220635.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	ZS7	Scaffold	90	538491	5252595	44.5	99.35	2.29	species_match	98.54	China	surface of Sargassum hemiphyllum	2025-05-12	98.51	True	
+GCF_062014551.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	TLV013	Scaffold	5	3299013	5164257	44.5	99.6	1.11	species_match	98.46	Israel	Coastal water	2026-08-30	98.5	True	
+GCF_062075920.1	V_alginolyticus	near_neighbour	Vibrio alginolyticus	PV1.3	Scaffold	69	212042	5295814	44.5	97.65	3.67	species_match	98.59	India	seawater	2018-02-23	98.52	True	
+GCF_001456255.1	V_natriegens	near_neighbour	Vibrio natriegens NBRC 15636 = ATCC 14048 = DSM 759	ATCC 14048	Complete Genome	2	3248023	5175153	45.0	99.93	3.79	species_match	99.99	USA	salt marsh mud	2012-02-27	98.21	True	
+GCF_001680065.1	V_natriegens	near_neighbour	Vibrio natriegens	CCUG 16373	Complete Genome	2	3498249	5549219	45.0	99.67	3.65	species_match	98.15	USA	sea water	missing	98.09	True	
+GCF_001680085.1	V_natriegens	near_neighbour	Vibrio natriegens	CCUG 16374	Complete Genome	2	3460038	5504684	44.5	99.73	3.42	species_match	98.15	USA	sea water	missing	98.13	True	
+GCF_025757485.1	V_natriegens	near_neighbour	Vibrio natriegens	PWH3a	Complete Genome	2	3332322	5273838	45.0	99.67	2.49	species_match	95.71	USA		1989	95.37	True	
+GCF_033843085.1	V_natriegens	near_neighbour	Vibrio natriegens NBRC 15636 = ATCC 14048 = DSM 759	ATCC 14048	Contig	2	3253271	5180406	45.0	99.93	3.79	species_match	99.99	USA	Salt marsh mud	1958	98.21	True	
+GCF_037746055.1	V_natriegens	near_neighbour	Vibrio natriegens		Complete Genome	2	3254314	5181449	45.0	99.93	3.79	species_match	99.99	missing		missing	98.14	True	
+GCF_041475595.1	V_natriegens	near_neighbour	Vibrio natriegens	JSH01	Complete Genome	2	3328358	5344502	45.0	96.14	2.46	species_match	98.21	South Korea	coastal soil	2024-04-18	98.13	True	
+GCF_048820715.1	V_natriegens	near_neighbour	Vibrio natriegens	F3	Contig	3	3381561	5508937	45.0	99.93	3.93	species_match	98.24	Mexico		2024-02	98.15	True	
+GCF_054110305.1	V_natriegens	near_neighbour	Vibrio natriegens	VCOD-2	Complete Genome	2	3258057	5185192	45.0	99.93	3.79	species_match	99.99	China	engineered strain constructed by markerless integration and overexpression of the tfoX gene into chromosome 1 of the fast-growing Vibrio natriegens Vmax	2019-12-25	98.17	True	
+GCF_062014565.1	V_natriegens	near_neighbour	Vibrio natriegens	TTO001	Scaffold	4	3477846	5651995	45.0	99.67	3.47	species_match	95.56	Israel		2025-08-07	95.45	True	
+GCF_014525215.1	V_harveyi	near_neighbour	Vibrio harveyi	2014V-1006	Contig	3	3631721	5890073	45.0	97.4	3.82	species_match	98.75	USA	missing	missing	98.75	True	
+GCF_016464165.1	V_harveyi	near_neighbour	Vibrio harveyi	bablab_jr006	Contig	269	136838	5712489	45.0	98.9	4.66	species_match	98.75	Cuba	tissue	2017-11	98.74	True	
+GCF_028551315.1	V_harveyi	near_neighbour	Vibrio harveyi	VH21FL	Complete Genome	4	3587877	5963675	45.0	99.47	2.56	species_match	98.81	South Korea	Diseased fish	2005	98.7	True	
+GCF_028898625.1	V_harveyi	near_neighbour	Vibrio harveyi	fish1	Complete Genome	2	3544513	5873963	45.0	99.55	3.81	species_match	98.72	Croatia	sea	2018-06-16	98.74	True	
+GCF_043422735.1	V_harveyi	near_neighbour	Vibrio harveyi	HQB-19	Scaffold	64	240825	5634971	45.0	98.49	2.79	species_match	98.53	China	Sediments in Litoditis marina habitat	2019-08-25	98.52	True	
+GCF_046246865.1	V_harveyi	near_neighbour	Vibrio harveyi	SY.PD22	Scaffold	40	419537	5839552	45.0	99.24	4.68	species_match	98.73	China	urea	2023	98.74	True	
+GCF_049311145.1	V_harveyi	near_neighbour	Vibrio harveyi	Kef 80	Contig	125	273254	6016964	45.0	98.75	3.96	species_match	98.72	Greece		2020-09	98.7	True	
+GCF_050017475.1	V_harveyi	near_neighbour	Vibrio harveyi	V418	Contig	40	870220	5780491	45.0	99.48	3.8	species_match	98.76	China	animal	2024-02	98.75	True	
+GCF_053209325.1	V_harveyi	near_neighbour	Vibrio harveyi	Vh2376	Contig	77	446309	5742859	45.0	99.01	3.49	species_match	98.73	China	aquatic foods	2023-08	98.75	True	
+GCF_061476715.1	V_harveyi	near_neighbour	Vibrio harveyi	VH_NO2	Contig	66	227631	5953234	45.0	99.18	3.92	species_match	98.64	Thailand	Tissue	2024-01-24	98.65	True	
+GCF_000400205.1	V_campbellii	near_neighbour	Vibrio campbellii 200612B	200612B	Scaffold	230	111395	5828972	45.5	100.0	0.28	species_match	96.46				97.72	True	
+GCF_001991055.1	V_campbellii	near_neighbour	Vibrio campbellii	1114GL	Chromosome	8	899714	5634111	45.5	100.0	0.39	species_match	96.41	Thailand		2005	97.68	True	
+GCF_014769105.1	V_campbellii	near_neighbour	Vibrio campbellii	DFP1796	Scaffold	82	384955	5720523	45.5	100.0	0.11	species_match	96.44	India	shrimp farm water	2016-12-30	97.75	True	
+GCF_020782055.1	V_campbellii	near_neighbour	Vibrio campbellii	FXH286	Contig	112	254101	5241150	45.5	99.61	0.06	species_match	96.92	China	seawater layers	2021-10-08T22:45:21Z	97.32	True	
+GCF_024442235.1	V_campbellii	near_neighbour	Vibrio campbellii	LJC011	Complete Genome	6	3332606	5532342	45.0	100.0	1.27	species_match	98.14	China	seawater	2017-12	96.35	True	
+GCF_044496695.1	V_campbellii	near_neighbour	Vibrio campbellii	LB503	Complete Genome	2	3495596	5637057	45.5	100.0	0.24	species_match	96.46	India		2009	97.79	True	
+GCF_045004265.1	V_campbellii	near_neighbour	Vibrio campbellii	LB314	Complete Genome	2	3524001	5615141	45.5	100.0	0.09	species_match	96.46	India	Penaeus monodon brooder body surface	2008	97.75	True	
+GCF_054400895.1	V_campbellii	near_neighbour	Vibrio campbellii	18-VB00022	Contig	99	521865	5917178	45.5	99.87	0.47	species_match	96.48	Ecuador	Shrimps	2018	97.71	True	
+GCF_061338615.1	V_campbellii	near_neighbour	Vibrio campbellii	MSR17	Scaffold	70	427587	5993660	45.5	99.74	0.54	species_match	96.44	Bangladesh	treated water from shrimp hatchery	2025-03-16	97.59	True	
+GCF_963872955.1	V_campbellii	near_neighbour	Vibrio campbellii CAIM 519 = NBRC 15631 = ATCC 25920		Contig	3	3253249	5178103	45.0	99.05	0.44	species_match	99.99	not collected		not collected	96.48	True	
+GCF_016761535.1	V_fluvialis	near_neighbour	Vibrio fluvialis	GCCln56	Scaffold	111	130274	4765993	50.0	99.58	1.02	species_match	98.55	Bangladesh	stool	2018-11-20	98.37	True	
+GCF_016761685.1	V_fluvialis	near_neighbour	Vibrio fluvialis	GCEnv6	Scaffold	39	249442	4897314	50.0	99.93	1.25	species_match	97.36	Bangladesh	soil	2018-10-11	97.4	True	
+GCF_017498155.1	V_fluvialis	near_neighbour	Vibrio fluvialis	GCCln108	Scaffold	72	314988	4819350	50.0	99.67	1.49	species_match	97.45	Bangladesh	stool	2019	97.51	True	
+GCF_017498205.1	V_fluvialis	near_neighbour	Vibrio fluvialis	GCCln107	Scaffold	79	314988	4822134	50.0	99.67	1.49	species_match	97.45	Bangladesh	stool	2019	97.5	True	
+GCF_021394355.1	V_fluvialis	near_neighbour	Vibrio fluvialis	JCM3737	Scaffold	97	134890	4771392	50.0	99.85	1.01	species_match	98.52	Japan	missing	1985	98.29	True	
+GCF_021394815.1	V_fluvialis	near_neighbour	Vibrio fluvialis	JCM3736	Scaffold	65	167047	4790404	50.0	99.74	1.54	species_match	98.49	Japan	missing	1985	98.3	True	
+GCF_022289935.1	V_fluvialis	near_neighbour	Vibrio fluvialis	PV92	Scaffold	118	175998	4620714	50.0	98.59	1.54	species_match	98.39	Colombia	Fresh water	2017-05-09	98.29	True	
+GCF_050875665.1	V_fluvialis	near_neighbour	Vibrio fluvialis	053	Contig	95	273780	4848400	50.0	99.93	1.23	species_match	97.28	Spain	stool	2016	97.37	True	
+GCF_055285395.1	V_fluvialis	near_neighbour	Vibrio fluvialis	SZ-V219	Contig	57	178913	4673822	50.0	99.93	1.23	species_match	98.51	China	pre-prepared meals	2024-06-11	98.33	True	
+GCF_061264355.1	V_fluvialis	near_neighbour	Vibrio fluvialis	sgVfluvl004	Contig	37	282339	4707818	50.0	99.93	1.01	species_match	98.63	Singapore	Clinical sample, Singapore	2018-04-23	98.39	True	
+GCF_000764345.1	V_navarrensis	near_neighbour	Vibrio navarrensis	0053-83	Contig	119	122943	4165305	48.5	99.08	0.45	species_match	97.28	USA	Clinical, wound	1983	97.48	True	
+GCF_012275065.1	V_navarrensis	near_neighbour	Vibrio navarrensis	0053-83	Chromosome	3	3031270	4287426	48.5	98.75	0.39	species_match	97.28	USA	wound	missing	97.44	True	
+GCF_014788305.1	V_navarrensis	near_neighbour	Vibrio navarrensis	2540-90	Complete Genome	2	3250151	4577565	48.0	99.12	0.98	species_match	99.99	Spain	missing	missing	97.71	True	
+GCF_014925445.1	V_navarrensis	near_neighbour	Vibrio navarrensis	VN-0507	Contig	135	135245	4271171	48.5	99.04	0.68	species_match	98.42	Germany	missing	2000	97.7	True	
+GCF_014925455.1	V_navarrensis	near_neighbour	Vibrio navarrensis	VN-0392	Contig	154	128994	4287414	48.5	98.69	0.66	species_match	98.56	Germany	missing	1999	97.76	True	
+GCF_014925475.1	V_navarrensis	near_neighbour	Vibrio navarrensis	VN-0414	Contig	175	113288	4208396	48.5	98.27	0.15	species_match	98.8	Germany	missing	2016	97.66	True	
+GCF_014925545.1	V_navarrensis	near_neighbour	Vibrio navarrensis	VN-0508	Contig	154	95596	4271707	48.5	98.82	1.42	species_match	98.4	Germany	missing	2000	97.86	True	
+GCF_016094345.1	V_navarrensis	near_neighbour	Vibrio navarrensis	WAPHLVBRA00023	Contig	151	173756	5026261	47.5	99.61	2.31	species_match	97.72	USA	environmental swab	2017-07	97.7	True	
+GCF_061263795.1	V_navarrensis	near_neighbour	Vibrio navarrensis	sgVnavrs001	Contig	66	182567	4268962	48.5	99.61	0.41	species_match	97.29	Singapore	Clinical sample, Singapore	2014-08-06	97.34	True	
+GCF_963891765.1	V_navarrensis	near_neighbour	Vibrio navarrensis		Contig	151	173756	5026261	47.5	99.61	2.31	species_match	97.72	not collected		not collected	97.7	True	
+GCF_000217675.1	V_anguillarum	near_neighbour	Vibrio anguillarum 775	775	Complete Genome	2	3063912	4052047	44.5	96.89	0.04	species_match	98.55	USA			98.81	True	
+GCF_002813855.1	V_anguillarum	near_neighbour	Vibrio anguillarum	PF4 substr. R6	Chromosome	4	999077	3836327	44.5	98.84	0.47	species_match	98.53	Chile		2017-01-15	98.65	True	
+GCF_003390535.1	V_anguillarum	near_neighbour	Vibrio anguillarum	PF4-E1-4	Chromosome	87	323877	4177324	44.5	97.51	0.39	species_match	98.55	Denmark	in vitro phage -resistant clone	2016	98.8	True	
+GCF_003390715.1	V_anguillarum	near_neighbour	Vibrio anguillarum	PF4-E2-6	Chromosome	60	312353	3854247	44.5	97.24	0.39	species_match	98.55	Denmark	in vitro phage -resistant clone	2016	98.8	True	
+GCF_018790285.1	V_anguillarum	near_neighbour	Vibrio anguillarum	A023 #9	Contig	113	114290	4035905	44.5	99.1	0.56	species_match	98.56	Denmark		2019	98.72	True	
+GCF_019846205.1	V_anguillarum	near_neighbour	Vibrio anguillarum	MCCC 1H00007	Scaffold	179	339213	3992252	44.5	99.52	1.13	species_match	98.5	China	laboratory	2020-08	98.52	True	
+GCF_036867025.2	V_anguillarum	near_neighbour	Vibrio anguillarum	V2022-104	Contig	4	3113333	4390791	44.5	99.15	0.82	species_match	98.55	Turkey		2022	98.81	True	
+GCF_049943555.1	V_anguillarum	near_neighbour	Vibrio anguillarum	V100	Contig	5	3107874	4320102	44.5	98.76	0.91	species_match	98.56	Turkey		2015	98.8	True	
+GCF_049943765.1	V_anguillarum	near_neighbour	Vibrio anguillarum	V76	Contig	5	3114093	4382210	44.5	98.58	0.3	species_match	98.55	Turkey		2013	98.81	True	
+GCF_977925685.1	V_anguillarum	near_neighbour	Vibrio anguillarum		Contig	2	2874563	3981273	44.5	99.78	1.01	species_match	98.42	Greece		1991-01-01	98.39	True	
+GCF_024748035.1	V_diabolicus	near_neighbour	Vibrio diabolicus	HS-64-4	Contig	83	157536	5172367	44.5	100.0	0.23	species_match	98.02	Canada	Clams	2016	98.11	True	
+GCF_024748225.1	V_diabolicus	near_neighbour	Vibrio diabolicus	HS-43-3	Contig	41	356719	5251744	44.5	100.0	0.31	species_match	97.89	Canada	Oyster	2016	98.06	True	
+GCF_032970405.1	V_diabolicus	near_neighbour	Vibrio diabolicus	T63	Contig	134	84456	5134597	45.0	99.95	0.33	species_match	98.02	Mexico	shrimp hepatopancreas	2023-01	98.1	True	
+GCF_041894685.1	V_diabolicus	near_neighbour	Vibrio diabolicus	EN18	Contig	65	226830	5254444	44.5	99.87	0.47	species_match	97.9	United Kingdom	missing	2020-09-01	98.09	True	
+GCF_043843435.1	V_diabolicus	near_neighbour	Vibrio diabolicus	2020RZ20	Contig	38	817678	5072848	45.0	99.95	0.05	species_match	98.07	not collected	Ocean	2020	98.18	True	
+GCF_045586155.1	V_diabolicus	near_neighbour	Vibrio diabolicus	SF42	Complete Genome	3	3284897	5214033	45.0	99.95	0.23	species_match	97.99	United Kingdom	missing	2020-09-01	98.14	True	
+GCF_050875825.1	V_diabolicus	near_neighbour	Vibrio diabolicus	003	Contig	116	236269	5136226	45.0	100.0	0.3	species_match	97.89	Spain	wound exudate	2020	98.07	True	
+GCF_054111865.1	V_diabolicus	near_neighbour	Vibrio diabolicus	ZF102	Complete Genome	3	3350707	5180830	45.0	99.48	0.2	species_match	97.94	USA	Zebrafish tank	2023-09	98.14	True	
+GCF_062058005.1	V_diabolicus	near_neighbour	Vibrio diabolicus		Contig	28	765885	5219844	45.0	99.74	0.47	species_match	97.93	United Kingdom	water	2023	98.11	True	
+GCF_903986945.1	V_diabolicus	near_neighbour	Vibrio diabolicus		Contig	160	175115	5117716	45.0	97.88	0.59	species_match	98.02	Atlantic Ocean		2018	98.11	True	
+GCF_001558255.2	Grimontia_hollisae	background	Grimontia hollisae	FDAARGOS_111	Complete Genome	2	3215321	3998439	49.5	99.41	0.27	species_match	99.99	USA	human	missing	99.315	True	
+GCF_009665295.1	Grimontia_hollisae	background	Grimontia hollisae	2013V-1029	Complete Genome	2	3342392	4130266	49.5	97.82	0.3	species_match	99.29	missing		missing	99.275	True	
+GCF_014525045.1	Grimontia_hollisae	background	Grimontia hollisae	2010V-1120	Contig	6	1171452	4220951	49.5	98.33	0.31	species_match	99.23	missing	missing	missing	99.225	True	
+GCF_900450635.1	Grimontia_hollisae	background	Grimontia hollisae	NCTC11640	Contig	4	3215332	4035504	49.5	99.46	0.45	species_match	99.99		feces	1900/1982	99.22999999999999	True	
+GCF_900450655.1	Grimontia_hollisae	background	Grimontia hollisae	NCTC11641	Contig	4	4053831	4096279	49.5	99.46	0.27	species_match	99.23	USA	stool	1900/1982	99.18	True	
+GCF_006124835.1	Photobacterium_damselae	background	Photobacterium damselae	Hep-2a-14	Contig	103	121515	4366567	41.0	97.24	1.79	species_match	98.26	USA	hepatopancreas	2014-09	98.16	True	
+GCF_026001825.1	Photobacterium_damselae	background	Photobacterium damselae subsp. damselae	04Ya311	Complete Genome	3	3211070	4642888	41.0	98.52	0.77	species_match	98.12	Japan		2004-09-17	98.09	True	
+GCF_028439335.1	Photobacterium_damselae	background	Photobacterium damselae	11V	Contig	211	32715	4073183	41.0	97.73	0.79	derived_species_match	98.27	Mexico	hepatopancreas	2016-10	98.18	True	
+GCF_062073184.1	Photobacterium_damselae	background	Photobacterium damselae subsp. damselae	CG5	Contig	10	1402672	5168527	40.5	98.87	2.14	species_match	96.88	South Korea	spleen	2025	97.205	True	
+GCF_062073196.1	Photobacterium_damselae	background	Photobacterium damselae subsp. damselae	WF12	Contig	3	3161515	4604857	41.0	99.27	0.74	species_match	98.53	South Korea	spleen	2025	98.21	True	
+GCF_014396945.1	Aeromonas_hydrophila	background	Aeromonas hydrophila	B-2	Contig	4	4960037	5220091	61.0	98.0	4.45	derived_species_match	97.02	USA	T-tube Fluid	2019-10	96.86	True	
+GCF_024199125.1	Aeromonas_hydrophila	background	Aeromonas hydrophila	117	Scaffold	81	159375	4725678	61.5	97.86	0.57	derived_species_match	97.09	China		2021	96.945	True	
+GCF_025755835.1	Aeromonas_hydrophila	background	Aeromonas hydrophila	SD/21-05	Contig	78	239795	4948178	61.0	98.78	2.37	derived_species_match	96.9	India	pond	2015-10-15	96.82	True	
+GCF_052058845.1	Aeromonas_hydrophila	background	Aeromonas hydrophila	AH-7	Complete Genome	2	5093775	5097438	61.0	97.66	1.0	species_match	96.9	Viet Nam		2017-03-10	96.86500000000001	True	
+GCF_055388525.1	Aeromonas_hydrophila	background	Aeromonas hydrophila	I-3	Complete Genome	1	4857591	4857591	61.5	97.55	1.53	species_match	96.99	Japan	river water	2024-03-19	96.95	True	
+GCF_024999425.1	Shewanella_baltica	background	Shewanella baltica	7FHM1	Contig	72	154789	5237165	46.0	98.43	0.46	species_match	96.88	Norway	fish gut	2018-11	97.18	True	
+GCF_024999515.1	Shewanella_baltica	background	Shewanella baltica	5FHM1	Contig	74	175916	5207048	46.0	98.32	1.11	species_match	96.86	Norway	fish gut	2018-11	97.265	True	
+GCF_024999605.1	Shewanella_baltica	background	Shewanella baltica	5FHA1	Contig	78	199635	5370743	46.0	97.97	1.03	species_match	96.86	Norway	fish gut	2018-11	97.055	True	
+GCF_039871505.1	Shewanella_baltica	background	Shewanella baltica	3A	Contig	49	213208	5056938	46.0	97.73	0.6	species_match	96.95	USA	marine estuary	2024-01-25	97.265	True	
+GCF_050849645.1	Shewanella_baltica	background	Shewanella baltica	MF04202	Contig	54	195132	5029829	46.5	98.62	0.51	species_match	96.7	Norway	food industry environment	2011	96.855	True	
+GCF_014854595.1	Plesiomonas_shigelloides	background	Plesiomonas shigelloides	P5462	Complete Genome	3	3490523	3843104	52.0	100.0	0.41	species_match	97.48	Hong Kong	feces	2018-06	97.52000000000001	True	
+GCF_059683945.1	Plesiomonas_shigelloides	background	Plesiomonas shigelloides	FX2024LZH003	Contig	47	310060	3852085	51.5	100.0	0.03	species_match	97.44	China	feces	2024-12	97.53999999999999	True	
+GCF_059684125.1	Plesiomonas_shigelloides	background	Plesiomonas shigelloides	5W2-Ps-1	Contig	49	180825	3816282	51.5	100.0	0.03	derived_species_match	97.86	China	River	2024-12	97.505	True	
+GCF_059684175.1	Plesiomonas_shigelloides	background	Plesiomonas shigelloides	4T1-Ps-1	Scaffold	44	188938	3811529	51.5	100.0	0.41	species_match	97.4	China	River	2024-12	97.465	True	
+GCF_059687015.1	Plesiomonas_shigelloides	background	Plesiomonas shigelloides	2X1-Ps-1	Contig	46	200280	3648199	52.0	100.0	0.14	derived_species_match	97.42	China	River	2024-12	97.525	True	
+GCF_024508055.1	Escherichia_coli	background	Escherichia coli	Evo1	Complete Genome	5	4675043	4816893	51.0	98.61	0.23	species_match	99.25	missing	missing	missing	97.525	True	
+GCF_028609765.1	Escherichia_coli	background	Escherichia coli	eco-241	Complete Genome	2	5255408	5595820	51.0	97.13	1.95	species_match	99.83	China	respiratory tract specimen	2018-03-13	97.305	True	
+GCF_053902955.1	Escherichia_coli	background	Escherichia coli	JNE112863	Complete Genome	2	4794661	4892815	50.5	99.39	0.38	species_match	98.62	Japan		2011	97.28	True	
+GCF_055380845.1	Escherichia_coli	background	Escherichia coli	OkiPb01706	Complete Genome	7	5300368	5658235	50.5	99.16	0.22	species_match	98.74	Japan	bovine feces	2024-09-17	97.485	True	
+GCF_056900295.1	Escherichia_coli	background	Escherichia coli	NCCP 13907	Complete Genome	2	5455940	5548675	50.5	99.51	0.15	species_match	99.97	South Korea	stool	2003	97.505	True	
+GCF_003717575.1	Salmonella_enterica	background	Salmonella enterica subsp. enterica serovar Typhi	311189_202186	Complete Genome	2	4799946	5017285	52.0	98.53	0.45	derived_species_match	98.51	missing	missing	2001	98.25	True	
+GCF_004848685.1	Salmonella_enterica	background	Salmonella enterica subsp. enterica serovar Bareilly str. CFSAN000752	CFSAN000752	Complete Genome	2	4726556	4857623	52.0	99.64	0.78	species_match	98.96	USA	Not Provided	2012-03-06	98.825	True	
+GCF_016018445.1	Salmonella_enterica	background	Salmonella enterica	S31	Contig	50	327477	4737823	52.0	99.63	0.44	derived_species_match	98.98	not collected	blood	2016/2018	98.85	True	
+GCF_030292605.1	Salmonella_enterica	background	Salmonella enterica	F83	Contig	42	397647	4770141	52.5	99.71	0.52	species_match	99.0	Hong Kong	missing	2022	98.82	True	
+GCF_037055435.1	Salmonella_enterica	background	Salmonella enterica	S151	Complete Genome	2	4741987	4791586	52.0	96.61	0.77	derived_species_match	98.9	Germany	intestine	2022-01-26	98.74000000000001	True	
+GCF_003589305.1	Listeria_monocytogenes	background	Listeria monocytogenes	N11-2037	Contig	12	542813	2938521	38.0	98.96	0.32	species_match	98.82	Switzerland	missing	2011-07-15	96.95	True	
+GCF_021494715.1	Listeria_monocytogenes	background	Listeria monocytogenes	991	Contig	16	1499289	2917268	38.0	99.1	0.32	species_match	99.99	Ireland	Food and food processing environment	2013-03-19	96.895	True	
+GCF_062105530.1	Listeria_monocytogenes	background	Listeria monocytogenes	IJBL6-1	Contig	15	541203	2859637	38.0	99.09	0.32	species_match	98.95	South Korea	beef	2024-10-17	96.975	True	
+GCF_007858165.1	Pseudomonas_fluorescens	background	Pseudomonas fluorescens	DSM 50090	Contig	31	663730	6374365	60.0	99.63	0.62	species_match	99.99	United Kingdom	pre-filter tanks	missing	99.705	True	
+GCF_041521055.1	Pseudomonas_fluorescens	background	Pseudomonas fluorescens	LZB 065	Contig	63	165750	6354346	60.0	97.39	0.58	species_match	99.99	not collected	not collected	not collected	99.735	True	
+GCF_043585125.1	Pseudomonas_fluorescens	background	Pseudomonas fluorescens	PFX1	Complete Genome	1	5923878	5923878	60.5	98.13	0.62	species_match	99.25	Turkey	soil	2018-08-19	99.07	True	
+GCF_054601635.1	Pseudomonas_fluorescens	background	Pseudomonas fluorescens	MAFF 301598	Contig	66	496308	6449710	60.0	99.68	1.44	species_match	99.45	Japan	strawberry	1984	99.39	True	
+GCF_965136665.1	Pseudomonas_fluorescens	background	Pseudomonas fluorescens	CIP69.13T	Scaffold	66	250609	6463832	60.0	99.48	0.62	species_match	99.99	not provided		not provided	99.675	True	
+GCF_001354515.1	Staphylococcus_aureus	background	Staphylococcus aureus	FL355	Scaffold	32	852415	2772237	32.5	98.66	0.39	species_match	99.93	USA	nasal	2009-05-01	98.88499999999999	True	
+GCF_033022915.1	Staphylococcus_aureus	background	Staphylococcus aureus	B96	Scaffold	24	442199	2803908	32.5	98.47	0.94	species_match	99.01	China	Burn wound	2022-12-30	98.935	True	
+GCF_057653795.1	Staphylococcus_aureus	background	Staphylococcus aureus	PC72	Complete Genome	2	2772555	2799823	33.0	98.21	0.39	species_match	98.98	USA	blood	2021-08-20	98.86	True	
+GCF_964302555.1	Staphylococcus_aureus	background	Staphylococcus aureus	MSSA02477	Contig	19	450644	2690334	32.5	98.3	0.39	species_match	99.97	Germany	not provided	2020	99.02	True	
+GCF_964303955.1	Staphylococcus_aureus	background	Staphylococcus aureus	MSSA02481	Contig	19	404078	2696957	33.0	98.43	0.62	species_match	97.2	Germany	not provided	2020	97.58	True	

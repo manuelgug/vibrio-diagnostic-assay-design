@@ -1,0 +1,28 @@
+marker_id	cluster	prev_target	prev_nontarget	prev_near_neighbour	single_copy	gene	product	mean_len_nt	protein_variants_per_genome	mobile_like	target	marker_type
+V_parahaemolyticus__C020043	C020043	1.0	0.0	0.0	1.0		putative pterin-binding protein	462	0.05	False	V_parahaemolyticus	species
+V_parahaemolyticus__C018894	C018894	1.0	0.0	0.0	1.0		RDD family protein	489	0.1125	False	V_parahaemolyticus	species
+V_parahaemolyticus__C018605	C018605	1.0	0.0	0.0	1.0		cystatin domain-containing protein	396	0.125	False	V_parahaemolyticus	species
+V_parahaemolyticus__C019007	C019007	1.0	0.0	0.0	1.0		hypothetical protein	348	0.125	False	V_parahaemolyticus	species
+V_parahaemolyticus__C018688	C018688	1.0	0.0	0.0	1.0		PilZ domain-containing protein	369	0.1375	False	V_parahaemolyticus	species
+V_parahaemolyticus__C033553	C033553	1.0	0.0	0.0	1.0		hypothetical protein	342	0.1375	False	V_parahaemolyticus	species
+V_parahaemolyticus__C033556	C033556	1.0	0.0	0.0	1.0		hypothetical protein	312	0.1375	False	V_parahaemolyticus	species
+V_parahaemolyticus__C018199	C018199	1.0	0.0	0.0	1.0		Hpt domain-containing protein	381	0.15	False	V_parahaemolyticus	species
+V_vulnificus__C078565	C078565	1.0	0.0	0.0	1.0		STAS domain-containing protein	300	0.025	False	V_vulnificus	species
+V_vulnificus__C025452	C025452	1.0	0.0	0.0	1.0	flaG	flagellar protein FlaG	429	0.05	False	V_vulnificus	species
+V_vulnificus__C025775	C025775	1.0	0.0	0.0	1.0		hypothetical protein	399	0.05	False	V_vulnificus	species
+V_vulnificus__C026159	C026159	1.0	0.0	0.0	1.0		isochorismate lyase	330	0.05	False	V_vulnificus	species
+V_vulnificus__C025334	C025334	1.0	0.0	0.0	1.0	acpS	holo-ACP synthase	381	0.0625	False	V_vulnificus	species
+V_vulnificus__C029881	C029881	1.0	0.0	0.0	1.0		ArsR/SmtB family transcription factor	312	0.0625	False	V_vulnificus	species
+V_vulnificus__C036000	C036000	1.0	0.0	0.0	1.0		hypothetical protein	300	0.0625	False	V_vulnificus	species
+V_vulnificus__C025101	C025101	1.0	0.0	0.0	1.0		DUF6482 family protein	312	0.075	False	V_vulnificus	species
+V_cholerae__C000487	C000487	1.0	0.0	0.0	1.0	pspC	envelope stress response membrane protein PspC	390	0.1	False	V_cholerae	species
+V_cholerae__C008800	C008800	1.0	0.0	0.0	1.0		LysR family transcriptional regulator	891	0.1	False	V_cholerae	species
+V_cholerae__C008899	C008899	1.0	0.0	0.0	1.0		response regulator	687	0.1	False	V_cholerae	species
+V_cholerae__C011578	C011578	1.0	0.0	0.0	1.0		phosphoribosyl-AMP cyclohydrolase	570	0.1	False	V_cholerae	species
+V_cholerae__C009100	C009100	1.0	0.0	0.0	1.0		C40 family peptidase	501	0.1125	False	V_cholerae	species
+V_cholerae__C012403	C012403	1.0	0.0	0.0	1.0		hypothetical protein	411	0.125	False	V_cholerae	species
+V_cholerae__C011765	C011765	1.0	0.0	0.0	1.0		phenolic acid decarboxylase	525	0.15	False	V_cholerae	species
+V_cholerae__C012641	C012641	1.0	0.0	0.0	1.0	ybgE	cyd operon protein YbgE	318	0.15	False	V_cholerae	species
+ctxA__C014528	C014528	1.0	0.0			ctxA	cholera enterotoxin catalytic subunit CtxA	777			ctxA	toxin
+tdh__C018949	C018949	1.0	0.0			tdh	thermostable direct hemolysin TDH	567			tdh	toxin
+trh__C036456	C036456	1.0	0.0			trh	TDH-related hemolysin TRH1	570			trh	toxin

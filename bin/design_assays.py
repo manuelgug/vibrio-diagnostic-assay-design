@@ -11,6 +11,10 @@ import argparse, collections, subprocess, sys, random
 import pandas as pd, primer3
 from Bio import SeqIO
 
+ASSAY_COLS = ["assay_id", "marker_id", "F", "R", "P", "F_tm", "R_tm", "P_tm", "F_gc", "R_gc", "P_gc",
+              "amplicon_len", "amplicon_start", "design_consensus", "primer3_penalty", "amplicon",
+              "F_hairpin_dg", "F_selfdimer_dg", "R_hairpin_dg", "R_selfdimer_dg", "P_hairpin_dg", "P_selfdimer_dg",
+              "FR_dimer_dg", "FP_dimer_dg", "RP_dimer_dg", "design_scope"]
 THERMO = dict(mv_conc=50, dv_conc=3.0, dntp_conc=0.8, dna_conc=250)
 
 
@@ -171,8 +175,7 @@ def main():
                 r["assay_id"] = f"{m}__allele{k}_A{len([x for x in rows if f'allele{k}_' in x['assay_id']]) + 1}"
                 r["design_scope"] = f"allele group {k} ({len(grp)}/{len(aln)})"
                 rows.append(r)
-    cols = ["assay_id", "marker_id", "F", "R", "P"]
-    pd.DataFrame(rows, columns=None if rows else cols).to_csv(f"{m}.assays.tsv", sep="\t", index=False)
+    pd.DataFrame(rows, columns=ASSAY_COLS).to_csv(f"{m}.assays.tsv", sep="\t", index=False)
     print(f"{m}: {len(aln)} seqs, conserved {cons_frac:.2%}, {len(rows)} assays", file=sys.stderr)
 
 

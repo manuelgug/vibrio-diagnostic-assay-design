@@ -1,0 +1,83 @@
+IQ-TREE multicore version 2.3.6 for Linux x86 64-bit built Dec 11 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    cesc (AVX2, FMA3, 62 GB RAM)
+Command: iqtree2 -s core_genome.aln.fna -m GTR+G -fast -T 8 --seed 42 -pre core_genome -quiet -redo
+Seed:    42 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Wed Dec  9 09:19:03 2026
+Kernel:  AVX+FMA - 8 threads (16 CPU cores detected)
+
+Reading alignment file core_genome.aln.fna ... Fasta format detected
+Reading fasta file: done in 0.20849 secs using 92.51% CPU
+Alignment most likely contains DNA/RNA sequences
+Alignment has 350 sequences with 82265 columns, 35925 distinct patterns
+36936 parsimony-informative, 1389 singleton sites, 43940 constant sites
+Analyzing sequences: done in 0.029857 secs using 777.2% CPU
+WARNING: 10 sequences contain more than 50% gaps/ambiguity
+NOTE: 24 identical sequences (see below) will be ignored for subsequent analysis
+Alignment was printed to core_genome.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to core_genome.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 2.06 seconds
+
+NOTE: 1519 MB RAM (1 GB) is required!
+Estimate model parameters (epsilon = 0.50)
+1. Initial log-likelihood: -1607229.10
+2. Current log-likelihood: -1476984.81
+3. Current log-likelihood: -1471631.81
+4. Current log-likelihood: -1471487.64
+5. Current log-likelihood: -1471483.17
+6. Current log-likelihood: -1471481.15
+Optimal log-likelihood: -1471480.87
+Rate parameters:  A-C: 0.89325  A-G: 3.87124  A-T: 1.09676  C-G: 0.64790  C-T: 5.94888  G-T: 1.00000
+Base frequencies:  A: 0.264  C: 0.228  G: 0.255  T: 0.253
+Gamma shape alpha: 0.276
+Parameters optimization took 6 rounds (52.576 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.766131 secs using 799.6% CPU
+Computing ML distances took 0.808034 sec (of wall-clock time) 6.461509 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000830443 secs using 622.1% CPU
+Computing RapidNJ tree took 0.354957 sec (of wall-clock time) 1.408107 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -1489891.399
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+
+Do NNI search on 2 best initial trees
+Estimate model parameters (epsilon = 0.500)
+BETTER TREE FOUND at iteration 1: -1470819.929
+Finish initializing candidate tree set (4)
+Current best tree score: -1470819.929 / CPU time: 64.108
+Number of iterations: 2
+TREE SEARCH COMPLETED AFTER 2 ITERATIONS / Time: 0h:2m:16s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.050)
+1. Initial log-likelihood: -1470819.929
+Optimal log-likelihood: -1470819.902
+Rate parameters:  A-C: 0.89261  A-G: 3.86975  A-T: 1.09526  C-G: 0.64747  C-T: 5.95208  G-T: 1.00000
+Base frequencies:  A: 0.264  C: 0.228  G: 0.255  T: 0.253
+Gamma shape alpha: 0.276
+Parameters optimization took 1 rounds (4.703 sec)
+BEST SCORE FOUND : -1470819.902
+Total tree length: 10.006
+
+Total number of iterations: 2
+CPU time used for tree search: 511.216 sec (0h:8m:31s)
+Wall-clock time used for tree search: 64.109 sec (0h:1m:4s)
+Total CPU time used: 1110.955 sec (0h:18m:30s)
+Total wall-clock time used: 141.725 sec (0h:2m:21s)
+
+Analysis results written to: 
+  IQ-TREE report:                core_genome.iqtree
+  Maximum-likelihood tree:       core_genome.treefile
+  Likelihood distances:          core_genome.mldist
+  Screen log file:               core_genome.log
+
+Date and Time: Wed Dec  9 09:21:26 2026

@@ -73,16 +73,16 @@ def draw_tree(tree_file, genomes, panel, pos, out):
     y(t.root)
     xmax = max(depths.values())
     fig = plt.figure(figsize=(10, max(6, 0.028 * len(tips) + 2)))
-    ax = fig.add_axes([0.02, 0.04, 0.50, 0.88]); hx = fig.add_axes([0.53, 0.04, 0.22, 0.88], sharey=ax)
+    ax = fig.add_axes([0.02, 0.04, 0.50, 0.84]); hx = fig.add_axes([0.53, 0.04, 0.22, 0.84], sharey=ax)
     for c in t.find_clades(order="preorder"):
         for k in c.clades:
             ax.plot([depths[c], depths[c]], [ypos[c], ypos[k]], c="#555555", lw=0.5)
             ax.plot([depths[c], depths[k]], [ypos[k], ypos[k]], c="#555555", lw=0.5)
     for c in tips:
         ax.scatter(depths[c], ypos[c], s=5, c=color_for(lab.get(c.name, ""), "near_neighbour"), lw=0, zorder=3)
-    ax.set_ylim(len(tips) - 0.5, -0.5); ax.axis("off")
-    ax.plot([0, xmax * 0.1], [len(tips) * 1.0, len(tips) * 1.0], c="#191919", lw=1)
-    ax.text(0, len(tips) * 1.0 + 3, f"{xmax * 0.1:.3f} subst./site", fontsize=7, va="top", color=TEXT2)
+    ax.set_ylim(len(tips) + 6, -0.5); ax.axis("off")
+    ax.plot([0, 0.05], [len(tips) + 2, len(tips) + 2], c="#191919", lw=1.2)
+    ax.text(0.06, len(tips) + 2, "0.05 subst./site", fontsize=7.5, va="center", color=TEXT2)
     # assay heatmap
     cols = panel.target.tolist()
     for j, (_, a) in enumerate(panel.iterrows()):
@@ -102,11 +102,11 @@ def draw_tree(tree_file, genomes, panel, pos, out):
     tl["label"] = tl.tip.map(lab)
     for l, sub in tl.groupby("label"):
         is_t = l in TARGET_COLORS
-        fig.text(0.765, 0.04 + 0.88 * (1 - (sub.y.median() + 0.5) / len(tips)), f"{label_fmt(l)} (n={len(sub)})",
+        fig.text(0.765, 0.04 + 0.84 * (1 - (sub.y.median() + 0.5) / len(tips)), f"{label_fmt(l)} (n={len(sub)})",
                  fontsize=8.5 if is_t else 6.5, style="italic", va="center",
                  color=TARGET_COLORS.get(l, TEXT2), fontweight="bold" if is_t else "normal")
     fig.suptitle("Core-genome phylogeny (IQ-TREE, GTR+G) with predicted panel results per genome",
-                 x=0.02, ha="left", fontweight="bold", y=0.995)
+                 x=0.02, ha="left", fontweight="bold", y=0.985)
     fig.savefig(out, dpi=220)
 
 
@@ -118,6 +118,9 @@ def main():
     ap.add_argument("--max_mm", type=int, default=2); ap.add_argument("--max_3p_mm", type=int, default=0)
     ap.add_argument("--max_probe_mm", type=int, default=2); ap.add_argument("--max_amplicon", type=int, default=500)
     ap.add_argument("--min_tm", type=float, default=50); ap.add_argument("--n_mock_reps", type=int, default=200)
+    ap.add_argument("--composite_below", type=float, default=0.95,
+                    help="try 2-assay composite channels when the best single assay is below this inclusivity")
+    ap.add_argument("--max_components", type=int, default=3)
     ap.add_argument("--seed", type=int, default=42)
     a = ap.parse_args()
     apply_style()
@@ -132,6 +135,47 @@ def main():
     P = P[P.genome.isin(G.accession)]
     mlst = pd.read_csv(a.mlst, sep="\t", dtype=str).set_index("accession").ST
     layout = pd.read_csv(a.panel_layout, sep="\t")
+
+    # ---- composite channels: two primer/probe sets sharing one dye -----------------
+    # For targets whose sequence diversity defeats a single design (e.g. trh1/trh2 alleles),
+    # test every pair of that target's assays as one channel (union of predicted positives).
+    pos = calls(P, a.max_mm, a.max_3p_mm, a.max_probe_mm, a.max_amplicon, a.min_tm)
+    R0 = perf(A, pos, G, grp)
+    comp_rows, comp_prods = [], []
+    tg_all = set(G.accession)
+    pos_by = {}
+    for q, g in pos:
+        pos_by.setdefault(q, set()).add(g)
+    def youden(ids, t):
+        u = set().union(*(pos_by.get(i, set()) for i in ids))
+        tg = grp.get(t, set()) & tg_all; ng = tg_all - tg
+        return len(u & tg) / max(len(tg), 1) - len(u & ng) / max(len(ng), 1)
+    for t, r in R0.groupby("target"):
+        if r.inclusivity.max() >= a.composite_below:
+            continue
+        # greedy forward selection: add the assay that most improves the channel's Youden J
+        chosen = [r.sort_values("inclusivity", ascending=False).assay_id.iloc[0]]
+        while len(chosen) < a.max_components:
+            cur = youden(chosen, t)
+            gains = {x: youden(chosen + [x], t) - cur for x in r.assay_id if x not in chosen}
+            if not gains or max(gains.values()) <= 0.02:
+                break
+            chosen.append(max(gains, key=gains.get))
+        if len(chosen) < 2:
+            continue
+        rows_ = A.set_index("assay_id").loc[chosen]
+        row = rows_.iloc[0].to_dict()
+        row.update(assay_id="+".join(chosen), **{k: " / ".join(rows_[k].astype(str)) for k in ("F", "R", "P", "amplicon_len")},
+                   primer3_penalty=rows_.primer3_penalty.sum() + 5 * (len(chosen) - 1),  # complexity cost
+                   design_scope=f"composite: {len(chosen)} primer/probe sets, same channel")
+        for c in [c for c in A.columns if c.endswith("_dg")]:
+            row[c] = rows_[c].min()
+        comp_rows.append(row)
+        comp_prods.append(P[P.assay_id.isin(chosen)].assign(assay_id="+".join(chosen)))
+        print(f"{t}: composite {' + '.join(chosen)} (J={youden(chosen, t):.3f})", file=sys.stderr)
+    if comp_rows:
+        A = pd.concat([A, pd.DataFrame(comp_rows)], ignore_index=True)
+        P = pd.concat([P] + comp_prods, ignore_index=True)
 
     # ---- default-threshold performance ------------------------------------------
     pos = calls(P, a.max_mm, a.max_3p_mm, a.max_probe_mm, a.max_amplicon, a.min_tm)
@@ -193,16 +237,28 @@ def main():
                  ha="left", fontweight="bold")
     fig.tight_layout(); fig.savefig("stringency_grid.png", dpi=200)
 
-    # ---- all-candidate overview ------------------------------------------------------
-    fig, ax = plt.subplots(figsize=(7.5, 4.6))
-    for t, s in A.groupby("target"):
-        ax.scatter((1 - s.exclusivity) * 100, s.inclusivity * 100, s=46, c=color_for(t),
-                   marker="o" if t.startswith("V_") else "D", edgecolor="white", lw=0.8, label=label_fmt(t), zorder=3)
-    ax.set_xlabel("non-target genomes predicted positive (%)"); ax.set_ylabel("target genomes detected (%)")
-    ax.set_title(f"All {len(A)} candidate assays at default stringency "
-                 f"(<= {a.max_mm} mm/primer, {a.max_3p_mm} in 3'-terminal 5 nt)", loc="left")
-    ax.axhline(100, c="#dddddd", lw=0.8, zorder=0); ax.axvline(0, c="#dddddd", lw=0.8, zorder=0)
-    ax.legend(fontsize=7.5, ncol=2, loc="lower right")
+    # ---- all-candidate overview: one dot per assay, panel choice ringed ----------------
+    order = [t for t in layout.target if t in set(A.target)]
+    rng = np.random.default_rng(a.seed)
+    fig, axes = plt.subplots(1, 2, figsize=(10, 0.55 * len(order) + 1.6), sharey=True)
+    for k, (col, xl) in enumerate([("inclusivity", "target genomes detected (%)"),
+                                   ("exclusivity", "non-target genomes predicted positive (%)")]):
+        ax = axes[k]
+        for i, t in enumerate(order):
+            s_ = A[A.target == t]
+            x = s_[col] * 100 if k == 0 else (1 - s_[col]) * 100
+            y = i + rng.uniform(-0.18, 0.18, len(s_))
+            ax.scatter(x, y, s=34, c=color_for(t), edgecolor="white", lw=0.7, zorder=3, alpha=0.9)
+            sel = s_.rank_in_target == 1
+            ax.scatter(x[sel], y[sel], s=110, facecolor="none", edgecolor="#191919", lw=1.4, zorder=4)
+        ax.set_xlabel(xl); ax.grid(axis="x", color="#eeeeee", lw=0.8); ax.set_axisbelow(True)
+        if k == 1:
+            ax.set_xlim(-0.5, max(5, ((1 - A.exclusivity) * 100).max() * 1.15))
+    axes[0].set_yticks(range(len(order)))
+    axes[0].set_yticklabels([label_fmt(t) + (" (toxin)" if not t.startswith("V_") else "") for t in order])
+    axes[0].invert_yaxis()
+    fig.suptitle(f"All {len(A)} candidate assays at default stringency (ring = selected for panel)",
+                 x=0.01, ha="left", fontweight="bold")
     fig.tight_layout(); fig.savefig("candidate_assays.png", dpi=200)
 
     # ---- binding-site mismatch profile in targets -----------------------------------
@@ -235,7 +291,12 @@ def main():
     fig.tight_layout(); fig.savefig("binding_site_mismatches.png", dpi=200)
 
     # ---- multiplex compatibility ---------------------------------------------------
-    olig = [(f"{label_fmt(p.target)} {o}", p[o], p.tube) for _, p in panel.iterrows() for o in "FRP"]
+    olig = []
+    for _, p in panel.iterrows():
+        for o in "FRP":
+            parts = str(p[o]).split(" / ")
+            for k, sq in enumerate(parts, 1):
+                olig.append((f"{label_fmt(p.target)} {o}{k if len(parts) > 1 else ''}", sq, p.tube))
     D = pd.DataFrame(index=[o[0] for o in olig], columns=[o[0] for o in olig], dtype=float)
     drows = []
     for (n1, s1, t1), (n2, s2, t2) in itertools.product(olig, olig):
@@ -253,9 +314,10 @@ def main():
     start = 0
     for t, n in pd.Series(tubes).groupby(tubes, sort=False).size().items():
         ax.add_patch(Rectangle((start, start), n, n, fill=False, ec="#191919", lw=1.6))
-        ax.text(start + n / 2, start - 0.3, f"tube {t}", ha="center", va="bottom", fontsize=8, fontweight="bold")
+        ax.text(start + n - 0.2, start + n - 0.25, f"tube {t}", ha="right", va="bottom", fontsize=9,
+                fontweight="bold", bbox=dict(fc="white", ec="none", pad=1.5))
         start += n
-    ax.set_title("Multiplex compatibility: oligo cross-dimers (boxes = oligos sharing a tube)", loc="left", pad=16)
+    ax.set_title("Multiplex compatibility: oligo cross-dimers (boxes = oligos sharing a tube)", loc="left")
     ax.tick_params(labelsize=7)
     fig.tight_layout(); fig.savefig("multiplex_dimers.png", dpi=200)
 

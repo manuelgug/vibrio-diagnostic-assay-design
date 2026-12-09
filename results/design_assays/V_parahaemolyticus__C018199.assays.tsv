@@ -1,0 +1,2 @@
+assay_id	marker_id	F	R	P	F_tm	R_tm	P_tm	F_gc	R_gc	P_gc	amplicon_len	amplicon_start	design_consensus	primer3_penalty	amplicon	F_hairpin_dg	F_selfdimer_dg	R_hairpin_dg	R_selfdimer_dg	P_hairpin_dg	P_selfdimer_dg	FR_dimer_dg	FP_dimer_dg	RP_dimer_dg	design_scope
+V_parahaemolyticus__C018199__A1	V_parahaemolyticus__C018199	ACAAGAGTTGGTTGATGAGC	AACGTGGGAATGATCTCC	AGCAAATGATTAAAGACACCTGCGC	59.9	58.08	66.37	45.0	50.0	44.0	72	29	0.99	4.027	ACAAGAGTTGGTTGATGAGCTNATTNTCCAGCAAATGATTAAAGACACCTGCGCGGAGATCATTCCCACGTT	0.13	-2.44	0.15	-3.68	0.22	-5.39	-2.26	-2.41	-2.68	all sequences (80)

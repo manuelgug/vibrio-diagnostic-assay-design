@@ -7,7 +7,7 @@
 
 include { SELECT_ASSEMBLIES; DOWNLOAD_GENOMES; SKANI_ANI; GENOME_QC; MLST } from './modules/local/genomes'
 include { PANGENOME; DISCOVER_MARKERS; EXTRACT_MARKER_SEQS; DESIGN_ASSAYS } from './modules/local/markers'
-include { BLAST_DB; INSILICO_PCR; CORE_PHYLOGENY; EVALUATE_ASSAYS; REPORT } from './modules/local/evaluation'
+include { BLAST_DB; INSILICO_PCR; TOXIN_CARRIERS; CORE_PHYLOGENY; EVALUATE_ASSAYS; REPORT } from './modules/local/evaluation'
 
 workflow {
     main:
@@ -41,10 +41,12 @@ workflow {
     // 6. In-silico PCR against every QC-passed genome
     db = BLAST_DB(qc.pass, fna)
     pcr = INSILICO_PCR(assays, db.db)
+    // sequence-based truth for toxin genes (catches pseudogenes / contig-split / mis-annotated copies)
+    truth = TOXIN_CARRIERS(disc.groups, disc.candidates, seqs.fasta, db.db)
     tree = CORE_PHYLOGENY(qc.pass, pan.genes, pan.presence, fna)
 
     // 7. Evaluation, multiplex panel, mock communities, report
-    ev = EVALUATE_ASSAYS(qc.pass, disc.groups, disc.candidates, assays, conservation, pcr.products,
+    ev = EVALUATE_ASSAYS(qc.pass, truth.groups, disc.candidates, assays, conservation, pcr.products,
                          tree.tree, mlst.mlst, file(params.mock_communities), file(params.panel_layout))
-    REPORT(qc.qc, mlst.mlst, disc.candidates, ev.tables.mix(disc.tables).collect(), ev.figures.mix(qc.figure, disc.figures).collect())
+    REPORT(qc.qc, mlst.mlst, disc.candidates, ev.tables.mix(disc.tables, truth.log).collect(), ev.figures.mix(qc.figure, disc.figures).collect())
 }

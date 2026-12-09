@@ -6,4 +6,7 @@ __pycache__/
 *.pyc
 results/pipeline_info/
 results/**/*.aln.fna
-results/
+results/pangenome/genes.tsv.gz
+results/skani_ani/
+results/pipeline_info/report.html
+results/extract_marker_seqs/

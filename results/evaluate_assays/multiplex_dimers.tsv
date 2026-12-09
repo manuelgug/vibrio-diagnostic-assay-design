@@ -1,0 +1,142 @@
+tube	oligo_1	oligo_2	dimer_dg	end_stability_dg	flag
+A	trh F3	trh R2	-12.31	-6.26	True
+A	V. parahaemolyticus F	trh R3	-7.16	-7.16	False
+A	trh F3	trh P2	-6.72	-5.19	False
+A	V. parahaemolyticus R	trh P3	-6.25	-2.52	False
+A	trh F1	trh P1	-6.23	-2.78	False
+B	V. cholerae P	V. vulnificus P	-6.07	-0.87	False
+A	trh F2	trh R1	-6.03	-2.16	False
+B	V. cholerae P	V. vulnificus F	-6.03	-2.23	False
+A	trh F3	trh P1	-5.91	-0.75	False
+A	tdh P	trh F3	-5.89	-2.16	False
+A	trh P2	trh R2	-5.81	-0.39	False
+B	V. cholerae P	V. vulnificus R	-5.74	-1.63	False
+B	V. vulnificus P	V. vulnificus R	-5.69	-2.26	False
+A	trh F3	trh R1	-5.5	-5.0	False
+A	trh F2	trh P1	-5.43	-0.46	False
+B	V. vulnificus F	V. vulnificus P	-5.41	-1.34	False
+B	ctxA F	ctxA P	-5.27	-1.14	False
+A	trh P1	trh P2	-5.22	-2.02	False
+A	V. parahaemolyticus P	trh F1	-5.21	-0.71	False
+B	V. cholerae R	V. vulnificus P	-5.09	-1.57	False
+A	V. parahaemolyticus R	trh F3	-5.08	-1.66	False
+A	V. parahaemolyticus R	trh R3	-5.04	-5.04	False
+A	tdh R	trh P1	-5.01	-3.4	False
+A	tdh F	trh P2	-5.01	-2.21	False
+A	tdh F	trh P1	-5.01	-2.7	False
+A	tdh F	tdh P	-5.01	-2.23	False
+A	trh F1	trh P3	-4.98	-0.49	False
+A	V. parahaemolyticus R	trh F1	-4.92	-4.42	False
+B	V. vulnificus P	ctxA R	-4.9	-1.28	False
+A	trh F1	trh P2	-4.82	-0.75	False
+A	trh P3	trh R3	-4.82	0.82	False
+B	V. cholerae P	V. cholerae R	-4.81	-1.84	False
+B	V. cholerae F	ctxA P	-4.8	-2.22	False
+A	V. parahaemolyticus R	trh P1	-4.8	-1.51	False
+B	V. vulnificus P	ctxA P	-4.8	-0.99	False
+B	ctxA P	ctxA R	-4.73	-1.51	False
+B	V. cholerae P	ctxA P	-4.72	-0.76	False
+A	trh F3	trh R3	-4.69	-4.27	False
+A	tdh P	trh P2	-4.67	-0.48	False
+A	V. parahaemolyticus P	trh F2	-4.64	2.18	False
+B	V. vulnificus F	ctxA F	-4.59	-4.13	False
+A	trh P3	trh R1	-4.57	-0.03	False
+A	tdh P	trh F2	-4.55	-2.08	False
+A	trh F2	trh R2	-4.39	-0.36	False
+A	V. parahaemolyticus F	tdh P	-4.37	-0.32	False
+A	V. parahaemolyticus F	trh P1	-4.37	-0.32	False
+A	V. parahaemolyticus F	trh P2	-4.37	-0.32	False
+A	trh P2	trh R3	-4.36	0.15	False
+A	trh P2	trh P3	-4.34	-0.23	False
+A	V. parahaemolyticus P	trh R2	-4.33	-0.65	False
+B	V. cholerae P	ctxA F	-4.32	0.81	False
+A	V. parahaemolyticus P	V. parahaemolyticus R	-4.32	-2.38	False
+B	V. cholerae F	V. cholerae R	-4.28	0.04	False
+A	tdh F	trh F3	-4.17	-1.1	False
+A	V. parahaemolyticus R	trh F2	-4.15	-0.31	False
+B	V. vulnificus R	ctxA F	-4.03	-0.72	False
+B	V. cholerae P	ctxA R	-4.03	-1.74	False
+B	V. cholerae F	ctxA R	-4.01	0.36	False
+A	V. parahaemolyticus F	tdh F	-3.99	-1.34	False
+A	tdh P	trh R1	-3.98	0.97	False
+B	V. cholerae R	ctxA F	-3.93	-1.27	False
+A	trh F3	trh P3	-3.88	-1.57	False
+A	tdh P	trh R2	-3.86	-0.58	False
+A	trh F2	trh P3	-3.81	-0.06	False
+A	tdh R	trh P2	-3.7	0.59	False
+A	tdh P	tdh R	-3.7	-0.87	False
+B	V. cholerae F	V. vulnificus R	-3.69	-0.68	False
+A	tdh R	trh R2	-3.68	-2.62	False
+B	V. cholerae F	V. vulnificus F	-3.66	0.46	False
+A	V. parahaemolyticus P	trh R1	-3.65	-0.71	False
+B	V. vulnificus F	ctxA P	-3.65	-1.67	False
+A	trh F1	trh F3	-3.64	-1.7	False
+A	V. parahaemolyticus P	trh P3	-3.64	-0.65	False
+A	tdh R	trh R1	-3.58	-0.95	False
+A	tdh R	trh R3	-3.57	0.12	False
+A	V. parahaemolyticus F	trh F3	-3.55	0.83	False
+A	V. parahaemolyticus F	V. parahaemolyticus R	-3.54	-3.07	False
+A	trh P2	trh R1	-3.5	1.48	False
+A	trh F2	trh F3	-3.47	1.16	False
+A	V. parahaemolyticus F	trh R1	-3.46	-2.58	False
+A	V. parahaemolyticus F	V. parahaemolyticus P	-3.41	-2.93	False
+A	V. parahaemolyticus P	tdh F	-3.36	0.07	False
+B	V. cholerae R	ctxA R	-3.36	-1.79	False
+A	tdh R	trh F3	-3.36	-0.04	False
+A	trh P1	trh R1	-3.32	-1.94	False
+A	V. parahaemolyticus F	trh F2	-3.2	-0.79	False
+A	tdh P	trh P3	-3.18	-1.0	False
+B	V. cholerae R	ctxA P	-3.15	-1.47	False
+A	trh P1	trh R3	-3.15	-2.49	False
+B	V. vulnificus R	ctxA P	-3.14	0.07	False
+B	V. vulnificus R	ctxA R	-3.1	0.69	False
+A	V. parahaemolyticus R	tdh P	-3.1	-1.51	False
+A	V. parahaemolyticus P	trh R3	-3.1	0.24	False
+A	V. parahaemolyticus P	tdh R	-3.09	-0.64	False
+B	V. vulnificus P	ctxA F	-3.05	0.46	False
+A	V. parahaemolyticus R	tdh R	-3.03	-0.56	False
+A	trh F1	trh R1	-3.01	-0.98	False
+B	V. vulnificus F	V. vulnificus R	-3.0	-3.16	False
+A	tdh R	trh F1	-2.96	-0.48	False
+A	tdh R	trh P3	-2.96	-0.88	False
+A	trh F1	trh F2	-2.96	0.63	False
+A	tdh P	trh R3	-2.95	1.0	False
+A	V. parahaemolyticus P	tdh P	-2.91	-2.3	False
+A	tdh F	trh F2	-2.89	-1.53	False
+A	tdh P	trh F1	-2.89	-1.91	False
+A	trh P1	trh R2	-2.89	0.14	False
+A	tdh F	trh R2	-2.88	-0.16	False
+A	trh F1	trh R2	-2.85	-0.91	False
+A	trh P1	trh P3	-2.84	-0.05	False
+A	tdh F	trh P3	-2.83	-2.25	False
+B	V. vulnificus F	ctxA R	-2.81	-2.08	False
+A	trh R2	trh R3	-2.81	0.67	False
+A	trh F2	trh P2	-2.8	0.87	False
+A	V. parahaemolyticus P	trh P2	-2.78	-2.3	False
+B	ctxA F	ctxA R	-2.77	1.1	False
+A	V. parahaemolyticus P	trh P1	-2.77	-2.37	False
+A	trh R1	trh R3	-2.75	0.24	False
+A	tdh P	trh P1	-2.75	-1.5	False
+A	V. parahaemolyticus F	tdh R	-2.7	-0.97	False
+A	trh F2	trh R3	-2.68	0.65	False
+A	tdh F	trh F1	-2.63	-0.18	False
+B	V. cholerae F	V. vulnificus P	-2.61	0.99	False
+A	V. parahaemolyticus R	trh R2	-2.6	-2.11	False
+A	tdh F	tdh R	-2.59	-0.41	False
+A	V. parahaemolyticus R	trh R1	-2.57	-0.59	False
+A	tdh F	trh R3	-2.56	0.24	False
+A	trh R1	trh R2	-2.53	-0.67	False
+B	V. cholerae F	V. cholerae P	-2.53	0.52	False
+A	tdh F	trh R1	-2.52	-0.67	False
+A	trh F1	trh R3	-2.51	0.24	False
+A	tdh R	trh F2	-2.5	1.62	False
+A	V. parahaemolyticus F	trh R2	-2.46	1.13	False
+A	trh P3	trh R2	-2.29	-0.03	False
+B	V. cholerae R	V. vulnificus F	-2.28	-1.0	False
+B	V. cholerae R	V. vulnificus R	-2.15	-1.55	False
+A	V. parahaemolyticus R	trh P2	-2.11	-1.51	False
+A	V. parahaemolyticus F	trh F1	-2.09	-0.19	False
+A	V. parahaemolyticus P	trh F3	-2.03	0.01	False
+B	V. cholerae F	ctxA F	-1.97	0.36	False
+A	V. parahaemolyticus F	trh P3	-1.89	-0.97	False
+A	V. parahaemolyticus R	tdh F	-1.75	0.81	False
