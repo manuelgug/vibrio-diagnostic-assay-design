@@ -85,6 +85,7 @@ Wells A/B are "tube A/B" in the pipeline outputs. Probes as TaqMan (5′ dye, 3�
 ## How it got there
 
 ![workflow](docs/img/metro_map.png)
+*How to read it: left to right, coloured lines are data streams and white stations are pipeline steps (tool or key setting underneath). Tall stations are where streams merge or split; grey and green boxes are input and output files.*
 
 **388 QC-passed genomes** (240 target, 100 near-neighbour *Vibrio*, 48 background) → pan-genome of all PGAP proteins
 → 24 species-specific marker genes + 3 toxin genes → **44 candidate assays**, each tested in silico against every
